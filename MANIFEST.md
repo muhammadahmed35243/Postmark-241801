@@ -16,7 +16,7 @@ Private repository: https://github.com/muhammadahmed35243/Postmark-241801
 | Independent checker | scripts/checker.cjs |
 | API contract, Postman collection | ops/openapi.json, ops/Postmark.postman_collection.json |
 | Deployment | Dockerfile, compose.yaml, ops/, .github/workflows/release.yml |
-| Guides and records | README.md, OPERATING.md, APPEAL.md, docs/ |
+| Guides and records | README.md, OPERATING.md, docs/ |
 
 ## Evidence
 
