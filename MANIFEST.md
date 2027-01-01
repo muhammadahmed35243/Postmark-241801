@@ -4,6 +4,7 @@ Release identifier: 241801-final-2027-01-01
 Student: Muhammad Ahmed (241801)
 
 Private repository: https://github.com/muhammadahmed35243/Postmark-241801
+Demo deployment (one API and PostgreSQL, health check only): https://postmark-241801.onrender.com
 
 | Item | Location |
 |---|---|
