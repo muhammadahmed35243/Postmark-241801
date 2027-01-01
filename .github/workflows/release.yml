@@ -11,8 +11,20 @@ jobs:
         with: {node-version: 22, cache: npm}
       - run: npm ci
       - run: npm run check
+      - run: npm audit --omit=dev --audit-level=high
       - run: npm run build && npm test
+      - run: BROWSER_PATH=/usr/bin/google-chrome npm run test:browser
+      - run: npm sbom --sbom-format cyclonedx > sbom.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-evidence
+          path: |
+            sbom.json
+            evidence/
       - run: node scripts/setup.cjs && docker build -t postmark:local . && docker compose up --no-build -d --wait
+      - uses: aquasecurity/trivy-action@0.28.0
+        with: {image-ref: "postmark:local", severity: "CRITICAL,HIGH", exit-code: "1", ignore-unfixed: true}
       - run: BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/rehearsal.cjs
       - run: BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/load.cjs
       - if: always()

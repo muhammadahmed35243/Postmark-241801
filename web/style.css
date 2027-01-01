@@ -104,3 +104,116 @@ fieldset select {
 details {
   margin: 16px 0;
 }
+textarea {
+  width: 100%;
+  font: 13px monospace;
+}
+.scroll {
+  overflow-x: auto;
+}
+table {
+  border-collapse: collapse;
+  margin: 10px 0;
+}
+td,
+th {
+  border: 1px solid #bfbcae;
+  padding: 4px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+.tab {
+  display: inline-block;
+  padding: 8px 12px;
+  text-transform: capitalize;
+}
+.tab.active {
+  background: #963a24;
+  color: white;
+  text-decoration: underline;
+}
+section {
+  margin: 16px 0;
+}
+.why {
+  border-left: 3px solid #958972;
+  padding-left: 10px;
+  margin: 8px 0;
+}
+.stale {
+  border: 2px dashed #963a24;
+  padding: 8px;
+}
+.on button {
+  background: #fffdf5;
+  color: #162c2b;
+}
+label.inline {
+  display: flex;
+  gap: 8px;
+  width: auto;
+}
+label.inline input {
+  width: auto;
+}
+.narrow {
+  display: none;
+}
+@media (max-width: 700px) {
+  main {
+    padding: 10px;
+  }
+  .narrow {
+    display: block;
+  }
+  .split.show-official .private,
+  .split.show-private .official {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@media print {
+  main > :not(.printable),
+  nav,
+  header {
+    display: none;
+  }
+}
+td,
+th {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+td code,
+td button {
+  white-space: nowrap;
+}
+pre {
+  white-space: pre-wrap;
+}
+@media (max-width: 700px) {
+  .slots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .slots article {
+    min-height: 0;
+    padding: 8px;
+  }
+  section {
+    padding: 10px;
+  }
+  td,
+  th {
+    padding: 2px 4px;
+    font-size: 13px;
+  }
+  td button {
+    padding: 4px;
+    font-size: 12px;
+  }
+}

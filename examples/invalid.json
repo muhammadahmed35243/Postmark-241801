@@ -1,0 +1,1 @@
+{"title":"bad","letters":["A","B"],"rules":["R1: A <- B & !B"],"starts":[[]],"required":[],"forbidden":[],"alarm":["A"],"permits":[]}

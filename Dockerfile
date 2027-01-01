@@ -3,7 +3,7 @@ WORKDIR /opt/postmark
 COPY package*.json ./
 RUN npm ci
 COPY . .
-RUN npm run build && npm test && npm prune --omit=dev
+RUN npm run build && npm run test:unit && npm prune --omit=dev
 FROM node:22-bookworm-slim
 WORKDIR /opt/postmark
 COPY --from=build /opt/postmark/node_modules node_modules

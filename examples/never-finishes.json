@@ -1,0 +1,7 @@
+{
+"title":"The clerk who never finishes",
+"letters":["A","B","C"],
+"rules":["N1: A <- !B","N2: B <- !A & !C","N3: C <- B"],
+"starts":[[]],
+"required":["A"],"forbidden":["B","C"],"alarm":["A","B","C"],"permits":[]
+}

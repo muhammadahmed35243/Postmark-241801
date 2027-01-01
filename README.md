@@ -78,13 +78,25 @@ Use Docker with Compose v2. In a fresh working copy run these commands.
     docker compose up --no-build -d --wait
     docker compose ps
 
-Setup generates an untracked .env file once. Use its role passwords for the network profile. The NGINX address is http://127.0.0.1:8080/. The two services use PostgreSQL and Redis. Open Grafana at http://127.0.0.1:3100/ using admin and GRAFANA_PASSWORD. Open the Postmark dashboard. Prometheus runs at http://127.0.0.1:9090/. PostgreSQL runs ops/schema.sql when its named volume is first created. Stop the stack with docker compose down to retain the database.
+Setup generates an untracked .env file once. Use its role passwords for the network profile. The NGINX address is http://127.0.0.1:8080/. The two services use PostgreSQL and Redis. Open Grafana at http://127.0.0.1:3100/ using admin and GRAFANA_PASSWORD. Open the Postmark dashboard. Prometheus runs at http://127.0.0.1:9090/. PostgreSQL runs the files in ops/migrations when its named volume is first created. Stop the stack with docker compose down to retain the database.
 
 Set BASE_URL to http://127.0.0.1:8080 using export BASE_URL=http://127.0.0.1:8080 in bash or $env:BASE_URL="http://127.0.0.1:8080" in PowerShell. Run network clients as follows.
 
     node --env-file=.env scripts/rehearsal.cjs
     node --env-file=.env scripts/field.cjs
     node --env-file=.env scripts/load.cjs
+
+## Service additions
+
+OPERATING.md lists settings, checks, diagnosis and recovery. In short:
+
+    npm run test:browser
+    node scripts/office.cjs data/quay.json classify
+    node scripts/checker.cjs data/quay.json examples/claim-support.json
+    npm run reconcile
+    npm run migrate                      # needs DATABASE_URL
+    node scripts/experiment.cjs
+    node scripts/rehearse-release.cjs
 
 ## Release environment
 

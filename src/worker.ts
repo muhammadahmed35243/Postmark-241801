@@ -1,11 +1,19 @@
+// Relay (outbox to Redis Streams), consumer group and permit-job runner.
 import "reflect-metadata";
 import { createClient } from "redis";
-import { db, Decision } from "./store";
-import { Dispatch, Bulletin } from "./mail";
-import { report, compile } from "./logic";
 import { hostname } from "node:os";
+import { db } from "./store";
+import { Dispatch } from "./mail";
+import { publish } from "./press";
+import { run as runJob } from "./jobs";
+
 const stream = "postmark:dispatch",
   group = "press";
+const CLAIM_AFTER_MS = 30000,
+  RETRY_LIMIT = 5;
+const consumer = hostname() + "-" + process.pid;
+type Entry = { id: string; message: { uid: string } };
+
 async function run() {
   await db.initialize();
   const client = createClient({ url: process.env.REDIS_URL });
@@ -16,37 +24,72 @@ async function run() {
   } catch (e) {
     if (!String(e).includes("BUSYGROUP")) throw e;
   }
+  const quarantine = async (item: Entry, reason: string) => {
+    await client.xAdd(stream + ":quarantine", "*", {
+      uid: String(item.message.uid),
+      source: item.id,
+      reason,
+    });
+    await client.xAck(stream, group, item.id);
+  };
   for (;;) {
-    const pending = await db
-      .getRepository(Dispatch)
-      .find({ where: { sent: false }, take: 40, order: { version: "ASC" } });
-    for (const row of pending) {
+    const repo = db.getRepository(Dispatch);
+    for (const row of await repo.find({
+      where: { sent: false },
+      take: 40,
+      order: { version: "ASC" },
+    })) {
+      // a crash between these two lines repeats the entry, never loses it
       await client.xAdd(stream, "*", { uid: row.uid });
-      await db.getRepository(Dispatch).update(row.uid, { sent: true });
+      await repo.update(row.uid, { sent: true });
     }
-    const batches = (await client.xReadGroup(
+    const claimed = (await client.xAutoClaim(
+      stream,
       group,
-      hostname(),
+      consumer,
+      CLAIM_AFTER_MS,
+      "0",
+      { COUNT: 12 },
+    )) as unknown as { messages: (Entry | null)[] };
+    const fresh = (await client.xReadGroup(
+      group,
+      consumer,
       { key: stream, id: ">" },
       { COUNT: 12, BLOCK: 1000 },
-    )) as unknown as
-      { messages: { id: string; message: { uid: string } }[] }[] | null;
-    for (const batch of batches ?? [])
-      for (const item of batch.messages) {
-        const { uid } = item.message;
-        const job = await db.getRepository(Dispatch).findOneByOrFail({ uid });
-        const event = await db
-          .getRepository(Decision)
-          .findOneByOrFail({ hearing: job.hearing, version: job.version });
-        const summary = report(event.snapshot.letters, compile());
-        await db
-          .getRepository(Bulletin)
-          .save({ uid, hearing: job.hearing, version: job.version, summary });
-        await client.xAck(stream, group, item.id);
-        console.log(
-          JSON.stringify({ uid, offset: item.id, worker: hostname() }),
-        );
+    )) as unknown as { messages: Entry[] }[] | null;
+    const items = [
+      ...claimed.messages.filter((m): m is Entry => m !== null),
+      ...(fresh ?? []).flatMap((b) => b.messages),
+    ];
+    for (const item of items) {
+      const [pending] = (await client.xPendingRange(
+        stream,
+        group,
+        item.id,
+        item.id,
+        1,
+      )) as unknown as { deliveriesCounter: number }[];
+      if (pending && pending.deliveriesCounter > RETRY_LIMIT) {
+        await quarantine(item, "retry limit");
+        continue;
       }
+      try {
+        const outcome = await publish(item.message.uid);
+        if (outcome === "unknown") await quarantine(item, "unknown dispatch");
+        else await client.xAck(stream, group, item.id); // only after commit
+        console.log(
+          JSON.stringify({
+            uid: item.message.uid,
+            offset: item.id,
+            consumer,
+            outcome,
+          }),
+        );
+      } catch (e) {
+        console.error(item.id, (e as Error).message); // stays pending
+      }
+    }
+    await runJob(consumer);
   }
 }
 run().catch((e) => {

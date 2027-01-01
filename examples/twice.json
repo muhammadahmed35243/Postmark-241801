@@ -1,0 +1,7 @@
+{
+"title":"A law written twice",
+"letters":["WRIT","VOID","SEAL","INK","BELL"],
+"rules":["P1: SEAL <- WRIT & !VOID","P2: SEAL <- INK"],
+"starts":[["WRIT"]],
+"required":["SEAL"],"forbidden":["VOID"],"alarm":["VOID","SEAL"],"permits":[]
+}

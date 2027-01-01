@@ -1,0 +1,13 @@
+groups:
+  - name: postmark
+    rules:
+      - alert: ReplicaDown
+        expr: up{job="postmark"} == 0
+        for: 30s
+        labels: { severity: page }
+        annotations: { summary: "API replica {{ $labels.instance }} is not answering" }
+      - alert: PublicationStalled
+        expr: max(postmark_publication_oldest_seconds) > 60
+        for: 1m
+        labels: { severity: page }
+        annotations: { summary: "A decision has waited over a minute for its bulletin" }

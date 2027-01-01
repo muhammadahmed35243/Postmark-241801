@@ -36,12 +36,6 @@ export class Bulletin {
   @Column() hearing!: string;
   @Column() version!: number;
   @Column("simple-json") summary!: object;
+  @Column({ default: 1 }) deliveries!: number;
 }
-export function visible(notes: Note[]) {
-  const active = new Map<string, Note>();
-  for (const note of notes) {
-    if (note.op === "add") active.set(note.text, note);
-    else if (note.seen.length) active.delete(note.text);
-  }
-  return [...active.values()];
-}
+export { visible } from "./orset";
