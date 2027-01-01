@@ -1,0 +1,106 @@
+{
+  "requests": [
+    "open (version 0)",
+    "deliver BELL (version 1)"
+  ],
+  "dispatchBeforeRestart": [
+    {
+      "uid": "relay-drill:1",
+      "hearing": "relay-drill",
+      "version": 1,
+      "sent": false
+    },
+    {
+      "uid": "relay-drill:2",
+      "hearing": "relay-drill",
+      "version": 2,
+      "sent": false
+    }
+  ],
+  "offsetsBeforeRestart": [
+    {
+      "id": "1798794751941-0",
+      "message": {
+        "uid": "relay-drill:1"
+      }
+    }
+  ],
+  "offsetsAfter": [
+    {
+      "id": "1798794751941-0",
+      "message": {
+        "uid": "relay-drill:1"
+      }
+    },
+    {
+      "id": "1798794753614-0",
+      "message": {
+        "uid": "relay-drill:1"
+      }
+    },
+    {
+      "id": "1798794753619-0",
+      "message": {
+        "uid": "relay-drill:2"
+      }
+    }
+  ],
+  "workerLog": [
+    {
+      "consumer": "Zeta37-7604",
+      "step": "relayed",
+      "uid": "relay-drill:1",
+      "offset": "1798794751941-0"
+    },
+    {
+      "consumer": "Zeta37-18968",
+      "step": "relayed",
+      "uid": "relay-drill:1",
+      "offset": "1798794753614-0"
+    },
+    {
+      "consumer": "Zeta37-18968",
+      "step": "relayed",
+      "uid": "relay-drill:2",
+      "offset": "1798794753619-0"
+    },
+    {
+      "consumer": "Zeta37-18968",
+      "uid": "relay-drill:1",
+      "offset": "1798794751941-0",
+      "outcome": "stored",
+      "acked": 1
+    },
+    {
+      "consumer": "Zeta37-18968",
+      "uid": "relay-drill:1",
+      "offset": "1798794753614-0",
+      "outcome": "duplicate",
+      "acked": 1
+    },
+    {
+      "consumer": "Zeta37-18968",
+      "uid": "relay-drill:2",
+      "offset": "1798794753619-0",
+      "outcome": "stored",
+      "acked": 1
+    }
+  ],
+  "rows": [
+    {
+      "uid": "relay-drill:1",
+      "deliveries": 2
+    },
+    {
+      "uid": "relay-drill:2",
+      "deliveries": 1
+    }
+  ],
+  "publicPrefix": {
+    "highestStored": 2,
+    "highestContiguous": 2,
+    "decided": 2,
+    "oldestGap": null,
+    "meaning": "complete: no later decision exists"
+  }
+}

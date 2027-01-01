@@ -1,0 +1,21 @@
+{
+  "keys": [
+    "hearing:cache@1"
+  ],
+  "ttlSeconds": 300,
+  "rule": "only immutable historical views are cached; live reads use PostgreSQL",
+  "reads": [
+    {
+      "label": "cold history",
+      "ms": 4.91
+    },
+    {
+      "label": "warm history, other replica",
+      "ms": 56.15
+    },
+    {
+      "label": "post-commit live",
+      "ms": 4.27
+    }
+  ]
+}

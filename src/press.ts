@@ -20,6 +20,9 @@ export function bulletinFor(event: Decision) {
 // The primary key (dispatch identity) is the promise of one bulletin. A repeat
 // delivery only counts itself; the caller acknowledges after this commits.
 export function publish(uid: string) {
+  // an undefined filter would match an arbitrary row
+  if (typeof uid !== "string" || !uid)
+    return Promise.resolve("unknown" as const);
   return atomically(async (manager) => {
     const job = await manager.getRepository(Dispatch).findOneBy({ uid });
     if (!job) return "unknown" as const;

@@ -2,6 +2,7 @@
 import "reflect-metadata";
 import { createClient } from "redis";
 import { hostname } from "node:os";
+import { existsSync } from "node:fs";
 import { db } from "./store";
 import { Dispatch } from "./mail";
 import { publish } from "./press";
@@ -9,8 +10,13 @@ import { run as runJob } from "./jobs";
 
 const stream = "postmark:dispatch",
   group = "press";
-const CLAIM_AFTER_MS = 30000,
+const CLAIM_AFTER_MS = Number(process.env.CLAIM_AFTER_MS) || 30000,
   RETRY_LIMIT = 5;
+// Controlled interruptions for the recovery drills; unset in a release.
+const fault = process.env.WORKER_FAULT;
+const pauseFile = process.env.PAUSE_FILE;
+const log = (entry: object) =>
+  console.log(JSON.stringify({ consumer, ...entry }));
 const consumer = hostname() + "-" + process.pid;
 type Entry = { id: string; message: { uid: string } };
 
@@ -19,11 +25,14 @@ async function run() {
   const client = createClient({ url: process.env.REDIS_URL });
   client.on("error", (e) => console.error(e.message));
   await client.connect();
-  try {
-    await client.xGroupCreate(stream, group, "0", { MKSTREAM: true });
-  } catch (e) {
-    if (!String(e).includes("BUSYGROUP")) throw e;
-  }
+  const ensureGroup = async () => {
+    try {
+      await client.xGroupCreate(stream, group, "0", { MKSTREAM: true });
+    } catch (e) {
+      if (!String(e).includes("BUSYGROUP")) throw e;
+    }
+  };
+  await ensureGroup();
   const quarantine = async (item: Entry, reason: string) => {
     await client.xAdd(stream + ":quarantine", "*", {
       uid: String(item.message.uid),
@@ -32,7 +41,7 @@ async function run() {
     });
     await client.xAck(stream, group, item.id);
   };
-  for (;;) {
+  const cycle = async () => {
     const repo = db.getRepository(Dispatch);
     for (const row of await repo.find({
       where: { sent: false },
@@ -40,7 +49,9 @@ async function run() {
       order: { version: "ASC" },
     })) {
       // a crash between these two lines repeats the entry, never loses it
-      await client.xAdd(stream, "*", { uid: row.uid });
+      const offset = await client.xAdd(stream, "*", { uid: row.uid });
+      log({ step: "relayed", uid: row.uid, offset });
+      if (fault === "relay-after-publish") process.exit(3);
       await repo.update(row.uid, { sent: true });
     }
     const claimed = (await client.xAutoClaim(
@@ -74,22 +85,37 @@ async function run() {
         continue;
       }
       try {
+        if (fault === "pause-before-publish" && pauseFile) {
+          log({ step: "paused", uid: item.message.uid, offset: item.id });
+          while (!existsSync(pauseFile))
+            await new Promise((r) => setTimeout(r, 100));
+        }
         const outcome = await publish(item.message.uid);
+        if (fault === "after-commit") {
+          log({ step: "committed", uid: item.message.uid, offset: item.id });
+          process.exit(3);
+        }
         if (outcome === "unknown") await quarantine(item, "unknown dispatch");
-        else await client.xAck(stream, group, item.id); // only after commit
-        console.log(
-          JSON.stringify({
-            uid: item.message.uid,
-            offset: item.id,
-            consumer,
-            outcome,
-          }),
-        );
+        else {
+          // only after commit
+          const acked = await client.xAck(stream, group, item.id);
+          log({ uid: item.message.uid, offset: item.id, outcome, acked });
+        }
       } catch (e) {
         console.error(item.id, (e as Error).message); // stays pending
       }
     }
     await runJob(consumer);
+  };
+  for (;;) {
+    try {
+      await cycle();
+    } catch (e) {
+      // lost Redis data removes the group; anything else is retried
+      console.error((e as Error).message);
+      if (String(e).includes("NOGROUP")) await ensureGroup();
+      await new Promise((r) => setTimeout(r, 500));
+    }
   }
 }
 run().catch((e) => {

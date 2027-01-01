@@ -1,0 +1,11 @@
+{
+  "reconcile": {
+    "hearing": "before-loss",
+    "decisions": 2,
+    "skipped": [],
+    "repeatedDeliveries": [],
+    "mismatched": [],
+    "replayDivergence": null
+  },
+  "identical": true
+}

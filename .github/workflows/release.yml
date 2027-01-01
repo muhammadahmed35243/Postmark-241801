@@ -12,7 +12,9 @@ jobs:
       - run: npm ci
       - run: npm run check
       - run: npm audit --omit=dev --audit-level=high
+      - run: sudo apt-get update && sudo apt-get install -y redis-server
       - run: npm run build && npm test
+        env: {REDIS_SERVER: redis-server}
       - run: BROWSER_PATH=/usr/bin/google-chrome npm run test:browser
       - run: npm sbom --sbom-format cyclonedx > sbom.json
       - uses: actions/upload-artifact@v4

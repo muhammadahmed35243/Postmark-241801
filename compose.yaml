@@ -37,6 +37,9 @@ services:
   press:
     <<: *api
     command: ["node","dist/worker.js"]
+    restart: unless-stopped
+    deploy:
+      replicas: 2
     healthcheck:
       disable: true
   east: *api

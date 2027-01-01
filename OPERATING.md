@@ -31,6 +31,8 @@ Second charter: CHARTER_FILE=data/mirror.json DB_FILE=mirror.sqlite npm start
     node scripts/rehearse-release.cjs
 
 The PostgreSQL tests start their own server from the embedded-postgres package.
+The Redis tests run when REDIS_SERVER names a redis-server binary (6.2 or later).
+Quarantined dispatches: node scripts/redrive.cjs lists them, node scripts/redrive.cjs <uid> redrives one.
 
 ## Interpreter and checker (after npm run build)
 
