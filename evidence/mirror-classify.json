@@ -1,0 +1,16 @@
+{
+  "category": "No fixed register",
+  "fixedCount": 0,
+  "groundedCount": 0,
+  "fixed": [],
+  "occurrence": {
+    "ACK": "empty family",
+    "BAN": "empty family",
+    "COPY": "empty family",
+    "FERRY": "empty family",
+    "NOTICE": "empty family",
+    "PRESS": "empty family",
+    "WRIT": "empty family"
+  },
+  "counterexample": {}
+}

@@ -1,0 +1,13 @@
+{
+  "rows": {
+    "hearing": 5,
+    "decision": 10,
+    "receipt": 10,
+    "dispatch": 10
+  },
+  "replayDivergence": null,
+  "tamperedCopyDivergesAt": {
+    "version": 2,
+    "reason": "register differs"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "passes": false,
+  "shortest": {
+    "breach": null,
+    "badTerminal": null,
+    "cycle": {
+      "start": "000",
+      "letters": [
+        "B",
+        "C",
+        "B",
+        "C"
+      ],
+      "word": "000",
+      "edges": 4,
+      "cycleEntry": 0
+    }
+  },
+  "runs": [
+    {
+      "start": "000",
+      "passes": false,
+      "closureVerified": false,
+      "states": [
+        "000",
+        "100",
+        "010",
+        "011",
+        "001",
+        "101"
+      ],
+      "edges": [
+        {
+          "from": "000",
+          "to": "100",
+          "letter": "A"
+        },
+        {
+          "from": "000",
+          "to": "010",
+          "letter": "B"
+        },
+        {
+          "from": "010",
+          "to": "011",
+          "letter": "C"
+        },
+        {
+          "from": "011",
+          "to": "001",
+          "letter": "B"
+        },
+        {
+          "from": "001",
+          "to": "101",
+          "letter": "A"
+        },
+        {
+          "from": "001",
+          "to": "000",
+          "letter": "C"
+        },
+        {
+          "from": "101",
+          "to": "100",
+          "letter": "C"
+        }
+      ],
+      "terminals": [
+        {
+          "word": "100",
+          "acceptable": true
+        }
+      ],
+      "breach": null,
+      "badTerminal": null,
+      "cycle": {
+        "start": "000",
+        "letters": [
+          "B",
+          "C",
+          "B",
+          "C"
+        ],
+        "word": "000",
+        "edges": 4,
+        "cycleEntry": 0
+      },
+      "ranks": null,
+      "longest": null
+    }
+  ]
+}

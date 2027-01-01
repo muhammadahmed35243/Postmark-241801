@@ -1,0 +1,86 @@
+{
+  "highestStored": 3,
+  "highestContiguous": 3,
+  "decided": 3,
+  "oldestGap": null,
+  "meaning": "complete: no later decision exists",
+  "bulletins": [
+    {
+      "uid": "press:1",
+      "hearing": "press",
+      "version": 1,
+      "summary": {
+        "hearing": "press",
+        "version": 1,
+        "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+        "permits": [],
+        "bits": "00000000",
+        "enabled": [
+          "BELL",
+          "VOID"
+        ],
+        "alarm": false,
+        "proof": {
+          "layers": [
+            [
+              "BELL",
+              "VOID"
+            ]
+          ],
+          "unexplained": []
+        }
+      },
+      "deliveries": 2
+    },
+    {
+      "uid": "press:2",
+      "hearing": "press",
+      "version": 2,
+      "summary": {
+        "hearing": "press",
+        "version": 2,
+        "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+        "permits": [],
+        "bits": "10000000",
+        "enabled": [
+          "VOID"
+        ],
+        "alarm": false,
+        "proof": {
+          "layers": [
+            [
+              "BELL",
+              "VOID"
+            ]
+          ],
+          "unexplained": []
+        }
+      },
+      "deliveries": 1
+    },
+    {
+      "uid": "press:3",
+      "hearing": "press",
+      "version": 3,
+      "summary": {
+        "hearing": "press",
+        "version": 3,
+        "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+        "permits": [],
+        "bits": "10000010",
+        "enabled": [],
+        "alarm": false,
+        "proof": {
+          "layers": [
+            [
+              "BELL",
+              "VOID"
+            ]
+          ],
+          "unexplained": []
+        }
+      },
+      "deliveries": 1
+    }
+  ]
+}

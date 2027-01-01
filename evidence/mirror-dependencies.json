@@ -1,0 +1,119 @@
+{
+  "edges": [
+    {
+      "from": "ACK",
+      "to": "NOTICE",
+      "sign": "negative",
+      "rule": "M1",
+      "ruleNumber": 1,
+      "position": 15,
+      "source": "M1: NOTICE <- !ACK & !BAN"
+    },
+    {
+      "from": "BAN",
+      "to": "NOTICE",
+      "sign": "negative",
+      "rule": "M1",
+      "ruleNumber": 1,
+      "position": 22,
+      "source": "M1: NOTICE <- !ACK & !BAN"
+    },
+    {
+      "from": "NOTICE",
+      "to": "ACK",
+      "sign": "positive",
+      "rule": "M2",
+      "ruleNumber": 2,
+      "position": 12,
+      "source": "M2: ACK <- NOTICE"
+    },
+    {
+      "from": "WRIT",
+      "to": "COPY",
+      "sign": "positive",
+      "rule": "M3",
+      "ruleNumber": 3,
+      "position": 13,
+      "source": "M3: COPY <- WRIT"
+    },
+    {
+      "from": "COPY",
+      "to": "WRIT",
+      "sign": "positive",
+      "rule": "M4",
+      "ruleNumber": 4,
+      "position": 13,
+      "source": "M4: WRIT <- COPY"
+    },
+    {
+      "from": "BAN",
+      "to": "PRESS",
+      "sign": "positive",
+      "rule": "M5",
+      "ruleNumber": 5,
+      "position": 14,
+      "source": "M5: PRESS <- BAN & !ACK"
+    },
+    {
+      "from": "ACK",
+      "to": "PRESS",
+      "sign": "negative",
+      "rule": "M5",
+      "ruleNumber": 5,
+      "position": 20,
+      "source": "M5: PRESS <- BAN & !ACK"
+    },
+    {
+      "from": "PRESS",
+      "to": "FERRY",
+      "sign": "positive",
+      "rule": "M6",
+      "ruleNumber": 6,
+      "position": 14,
+      "source": "M6: FERRY <- PRESS"
+    },
+    {
+      "from": "BAN",
+      "to": "WRIT",
+      "sign": "positive",
+      "rule": "M7",
+      "ruleNumber": 7,
+      "position": 13,
+      "source": "M7: WRIT <- BAN"
+    }
+  ],
+  "components": [
+    {
+      "letters": [
+        "ACK",
+        "NOTICE"
+      ],
+      "cyclic": true
+    },
+    {
+      "letters": [
+        "BAN"
+      ],
+      "cyclic": false
+    },
+    {
+      "letters": [
+        "COPY",
+        "WRIT"
+      ],
+      "cyclic": true
+    },
+    {
+      "letters": [
+        "FERRY"
+      ],
+      "cyclic": false
+    },
+    {
+      "letters": [
+        "PRESS"
+      ],
+      "cyclic": false
+    }
+  ]
+}

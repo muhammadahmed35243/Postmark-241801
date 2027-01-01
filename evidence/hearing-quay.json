@@ -1,0 +1,145 @@
+[
+  {
+    "seq": 1,
+    "hearing": "harbour",
+    "version": 1,
+    "actor": "clerk",
+    "key": "f2ce1e73-4c0f-4595-aabb-47509cde8aee",
+    "command": {
+      "key": "f2ce1e73-4c0f-4595-aabb-47509cde8aee",
+      "version": 0,
+      "action": "open",
+      "start": 0
+    },
+    "snapshot": {
+      "phase": "Active",
+      "version": 1,
+      "letters": [],
+      "trace": [
+        "00000000"
+      ],
+      "start": 0,
+      "permits": [],
+      "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989"
+    },
+    "at": "2027-01-01T08:55:28.714Z"
+  },
+  {
+    "seq": 2,
+    "hearing": "harbour",
+    "version": 2,
+    "actor": "clerk",
+    "key": "3cbf9868-28c0-4ecd-9280-16a2bf4e997e",
+    "command": {
+      "key": "3cbf9868-28c0-4ecd-9280-16a2bf4e997e",
+      "version": 1,
+      "action": "deliver",
+      "letter": "BELL"
+    },
+    "snapshot": {
+      "phase": "Active",
+      "version": 2,
+      "letters": [
+        "BELL"
+      ],
+      "trace": [
+        "00000000",
+        "10000000"
+      ],
+      "start": 0,
+      "permits": [],
+      "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989"
+    },
+    "at": "2027-01-01T08:55:28.726Z"
+  },
+  {
+    "seq": 3,
+    "hearing": "harbour",
+    "version": 3,
+    "actor": "clerk",
+    "key": "17409414-d837-4509-884d-fa4ea2049bed",
+    "command": {
+      "key": "17409414-d837-4509-884d-fa4ea2049bed",
+      "version": 2,
+      "action": "deliver",
+      "letter": "VOID"
+    },
+    "snapshot": {
+      "phase": "Active",
+      "version": 3,
+      "letters": [
+        "BELL",
+        "VOID"
+      ],
+      "trace": [
+        "00000000",
+        "10000000",
+        "10000010"
+      ],
+      "start": 0,
+      "permits": [],
+      "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989"
+    },
+    "at": "2027-01-01T08:55:28.735Z"
+  },
+  {
+    "seq": 4,
+    "hearing": "harbour",
+    "version": 4,
+    "actor": "inspector",
+    "key": "52bb9e46-fb79-448b-823b-0832953bfab4",
+    "command": {
+      "key": "52bb9e46-fb79-448b-823b-0832953bfab4",
+      "version": 3,
+      "action": "seal"
+    },
+    "snapshot": {
+      "phase": "Sealed",
+      "version": 4,
+      "letters": [
+        "BELL",
+        "VOID"
+      ],
+      "trace": [
+        "00000000",
+        "10000000",
+        "10000010"
+      ],
+      "start": 0,
+      "permits": [],
+      "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+      "cycle": null
+    },
+    "at": "2027-01-01T08:55:28.742Z"
+  },
+  {
+    "seq": 5,
+    "hearing": "harbour",
+    "version": 5,
+    "actor": "judge",
+    "key": "a2b591b9-4fef-40aa-8ee7-cc0980b28aab",
+    "command": {
+      "key": "a2b591b9-4fef-40aa-8ee7-cc0980b28aab",
+      "version": 4,
+      "action": "publish"
+    },
+    "snapshot": {
+      "phase": "Published",
+      "version": 5,
+      "letters": [
+        "BELL",
+        "VOID"
+      ],
+      "trace": [
+        "00000000",
+        "10000000",
+        "10000010"
+      ],
+      "start": 0,
+      "permits": [],
+      "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+      "cycle": null
+    },
+    "at": "2027-01-01T08:55:28.749Z"
+  }
+]

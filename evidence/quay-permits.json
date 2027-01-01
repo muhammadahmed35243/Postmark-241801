@@ -1,0 +1,4961 @@
+{
+  "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+  "withLoss": {
+    "options": {
+      "courierLoses": true
+    },
+    "winner": {
+      "ids": [
+        "A",
+        "D"
+      ],
+      "cost": 5,
+      "qualifies": true,
+      "longest": 10,
+      "failure": null
+    },
+    "distinctRuleSets": 64,
+    "setsConsidered": 256,
+    "table": [
+      {
+        "ids": [],
+        "cost": 0,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C"
+        ],
+        "cost": 1,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "F"
+        ],
+        "cost": 1,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B"
+        ],
+        "cost": 2,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D"
+        ],
+        "cost": 2,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "D",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "H"
+        ],
+        "cost": 2,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "F"
+        ],
+        "cost": 2,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A"
+        ],
+        "cost": 3,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "A",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "G"
+        ],
+        "cost": 3,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C"
+        ],
+        "cost": 3,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "B",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "F"
+        ],
+        "cost": 3,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D"
+        ],
+        "cost": 3,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "D",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "H"
+        ],
+        "cost": 3,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "F"
+        ],
+        "cost": 3,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "D",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "F",
+          "H"
+        ],
+        "cost": 3,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "E"
+        ],
+        "cost": 4,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "E",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C"
+        ],
+        "cost": 4,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "A",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "F"
+        ],
+        "cost": 4,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "01000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "COPY",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D"
+        ],
+        "cost": 4,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "H"
+        ],
+        "cost": 4,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "B",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "G"
+        ],
+        "cost": 4,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "01000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL",
+            "SEAL",
+            "PRESS",
+            "FERRY",
+            "WRIT"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "H"
+        ],
+        "cost": 4,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "D",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "F",
+          "G"
+        ],
+        "cost": 4,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "F"
+        ],
+        "cost": 4,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "B",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "F"
+        ],
+        "cost": 4,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "D",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "F",
+          "H"
+        ],
+        "cost": 4,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "D"
+        ],
+        "cost": 5,
+        "qualifies": true,
+        "longest": 10,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "H"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "A",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "G"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "E"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "E",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "G"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "E",
+          "F"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "01000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "COPY",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "G",
+          "H"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "01000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL",
+            "SEAL",
+            "PRESS",
+            "FERRY",
+            "WRIT"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "F"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "A",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "H"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "B",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "F"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "F",
+          "H"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "B",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "H"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "D",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "F",
+          "G"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "F",
+          "H"
+        ],
+        "cost": 5,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "D",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D"
+        ],
+        "cost": 6,
+        "qualifies": true,
+        "longest": 9,
+        "failure": null
+      },
+      {
+        "ids": [
+          "D",
+          "E"
+        ],
+        "cost": 6,
+        "qualifies": true,
+        "longest": 10,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "G"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "E"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "E",
+          "H"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "E",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "F"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "H"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "A",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "F"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "D",
+          "start": "01000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "COPY",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "F",
+          "H"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "A",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "G"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "H"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "F",
+          "G"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "G"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "E",
+          "F"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "01000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "COPY",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "G",
+          "H"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "01000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL",
+            "SEAL",
+            "PRESS",
+            "FERRY",
+            "WRIT"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "F",
+          "G"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "F"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "F",
+          "H"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "B",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "F",
+          "H"
+        ],
+        "cost": 6,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "D",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "H"
+        ],
+        "cost": 7,
+        "qualifies": true,
+        "longest": 7,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "H"
+        ],
+        "cost": 7,
+        "qualifies": true,
+        "longest": 9,
+        "failure": null
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "E"
+        ],
+        "cost": 7,
+        "qualifies": true,
+        "longest": 9,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "E"
+        ],
+        "cost": 7,
+        "qualifies": true,
+        "longest": 10,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "F"
+        ],
+        "cost": 7,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "E",
+          "G"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "H"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "G"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "F",
+          "G"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "E"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "G"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "E",
+          "F"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "G",
+          "H"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "E",
+          "H"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "E",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "E",
+          "F"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "D",
+          "start": "01000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "COPY",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "G",
+          "H"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "E",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "F"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "F",
+          "H"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "A",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "F",
+          "G"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "F",
+          "H"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "F",
+          "G"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 7,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "F",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": true,
+        "longest": 6,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": true,
+        "longest": 8,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": true,
+        "longest": 8,
+        "failure": null
+      },
+      {
+        "ids": [
+          "D",
+          "E",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": true,
+        "longest": 9,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "E"
+        ],
+        "cost": 8,
+        "qualifies": true,
+        "longest": 10,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "F",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "cost": 8,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "G"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "G"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "E",
+          "F"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "01000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "COPY",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "G",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "E"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "E",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "E",
+          "G"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "F"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "F",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "F",
+          "G"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "G"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "E",
+          "F"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "G",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "F",
+          "G"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "G",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "E",
+          "start": "00000000",
+          "kind": "badTerminal",
+          "letters": [
+            "BELL"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 8,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "E",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": true,
+        "longest": 8,
+        "failure": null
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "E",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": true,
+        "longest": 8,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "E"
+        ],
+        "cost": 9,
+        "qualifies": true,
+        "longest": 10,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "E",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": true,
+        "longest": 10,
+        "failure": null
+      },
+      {
+        "ids": [
+          "D",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "F",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "F",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "E"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "E",
+          "G"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "E",
+          "G"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "G"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "F",
+          "G"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "G"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "E",
+          "F"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "01000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "COPY",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "G",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "F",
+          "G"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "E",
+          "F"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "G",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "F"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "F",
+          "G"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 9,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "E",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": true,
+        "longest": 8,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": true,
+        "longest": 8,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "E"
+        ],
+        "cost": 10,
+        "qualifies": true,
+        "longest": 9,
+        "failure": null
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "E",
+          "G"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "E"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "G"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "E",
+          "F"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "G",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "E",
+          "F"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "D",
+          "start": "01000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "COPY",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "G",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "01000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "COPY",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "E",
+          "G"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "E",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "E",
+          "G"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "F",
+          "G"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "F",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "F",
+          "G"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "G",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 10,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "F",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": true,
+        "longest": 7,
+        "failure": null
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": true,
+        "longest": 8,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "E",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": true,
+        "longest": 9,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "cost": 11,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "E"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "E",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "E",
+          "G"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "E",
+          "G"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "G"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "F"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "G",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "F",
+          "G"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "G",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 11,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": true,
+        "longest": 7,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": true,
+        "longest": 8,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "E",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": true,
+        "longest": 8,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "E",
+          "G"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "E",
+          "G"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "E",
+          "F"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "G",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "G"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "F",
+          "G"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 12,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 13,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 13,
+        "qualifies": true,
+        "longest": 15,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "G"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "E",
+          "H"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "E",
+          "G"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "C",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "G",
+          "H"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 13,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "H"
+        ],
+        "cost": 14,
+        "qualifies": true,
+        "longest": 8,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "E",
+          "G"
+        ],
+        "cost": 14,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 14,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 14,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 14,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 14,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": "H",
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "WRIT",
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 14,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 14,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 14,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 14,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 14,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "H"
+        ],
+        "cost": 15,
+        "qualifies": true,
+        "longest": 7,
+        "failure": null
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "G"
+        ],
+        "cost": 15,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 15,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 15,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "00000000",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS",
+            "VOID"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 15,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 15,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 15,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 15,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 16,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "cost": 16,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 16,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 16,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "G",
+          "H"
+        ],
+        "cost": 17,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 17,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      },
+      {
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "cost": 18,
+        "qualifies": false,
+        "longest": null,
+        "failure": {
+          "lost": null,
+          "start": "10000010",
+          "kind": "breach",
+          "letters": [
+            "SEAL",
+            "PRESS"
+          ]
+        }
+      }
+    ]
+  },
+  "noLoss": {
+    "winner": {
+      "ids": [
+        "D"
+      ],
+      "cost": 2,
+      "qualifies": true,
+      "longest": 8,
+      "failure": null
+    }
+  },
+  "runtimeMs": 91.3095,
+  "peakRssMb": 58.66015625
+}

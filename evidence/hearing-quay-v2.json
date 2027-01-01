@@ -1,0 +1,32 @@
+{
+  "phase": "Active",
+  "version": 2,
+  "letters": [
+    "BELL"
+  ],
+  "trace": [
+    "00000000",
+    "10000000"
+  ],
+  "start": 0,
+  "permits": [],
+  "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+  "bits": "10000000",
+  "enabled": [
+    "VOID"
+  ],
+  "proof": {
+    "layers": [
+      [
+        "BELL",
+        "VOID"
+      ]
+    ],
+    "unexplained": []
+  },
+  "terminal": false,
+  "alarm": false,
+  "goal": false,
+  "title": "The charter of Paper Quay",
+  "deliveries": 1
+}

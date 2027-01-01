@@ -1,0 +1,8 @@
+fix available via `npm audit fix --force`
+Will install typeorm@1.1.4, which is a breaking change
+node_modules/minimatch
+
+3 moderate severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force

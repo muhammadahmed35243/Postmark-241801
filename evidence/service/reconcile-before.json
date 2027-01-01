@@ -1,0 +1,58 @@
+[
+  {
+    "hearing": "race0",
+    "decisions": 1,
+    "skipped": [
+      1
+    ],
+    "repeatedDeliveries": [],
+    "mismatched": [],
+    "replayDivergence": null
+  },
+  {
+    "hearing": "race2",
+    "decisions": 2,
+    "skipped": [
+      1,
+      2
+    ],
+    "repeatedDeliveries": [],
+    "mismatched": [],
+    "replayDivergence": null
+  },
+  {
+    "hearing": "lost",
+    "decisions": 3,
+    "skipped": [
+      1,
+      2,
+      3
+    ],
+    "repeatedDeliveries": [],
+    "mismatched": [],
+    "replayDivergence": null
+  },
+  {
+    "hearing": "free",
+    "decisions": 1,
+    "skipped": [
+      1
+    ],
+    "repeatedDeliveries": [],
+    "mismatched": [],
+    "replayDivergence": null
+  },
+  {
+    "hearing": "press",
+    "decisions": 3,
+    "skipped": [],
+    "repeatedDeliveries": [
+      {
+        "version": 1,
+        "deliveries": 2
+      }
+    ],
+    "mismatched": [],
+    "replayDivergence": null
+  }
+]

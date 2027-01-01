@@ -1,0 +1,36 @@
+{
+  "claim": "Every terminal reached from empty mail is grounded",
+  "found": true,
+  "letters": 2,
+  "rules": 2,
+  "literals": 2,
+  "tried": 56,
+  "cleared": [
+    "2 letters 1 rules 0 literals",
+    "2 letters 1 rules 1 literals",
+    "2 letters 1 rules 2 literals",
+    "2 letters 2 rules 0 literals",
+    "2 letters 2 rules 1 literals"
+  ],
+  "charter": {
+    "title": "counterexample",
+    "letters": [
+      "A",
+      "B"
+    ],
+    "rules": [
+      "R1: A <- A",
+      "R2: A <- !A"
+    ],
+    "starts": [
+      []
+    ],
+    "required": [],
+    "forbidden": [],
+    "alarm": [
+      "A",
+      "B"
+    ],
+    "permits": []
+  }
+}

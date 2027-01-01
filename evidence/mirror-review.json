@@ -1,0 +1,259 @@
+{
+  "passes": false,
+  "shortest": {
+    "breach": null,
+    "badTerminal": null,
+    "cycle": {
+      "start": "0000000",
+      "letters": [
+        "NOTICE",
+        "ACK",
+        "NOTICE",
+        "ACK"
+      ],
+      "word": "0000000",
+      "edges": 4,
+      "cycleEntry": 0
+    }
+  },
+  "runs": [
+    {
+      "start": "0000000",
+      "passes": false,
+      "closureVerified": false,
+      "states": [
+        "0000000",
+        "0000100",
+        "1000100",
+        "1000000"
+      ],
+      "edges": [
+        {
+          "from": "0000000",
+          "to": "0000100",
+          "letter": "NOTICE"
+        },
+        {
+          "from": "0000100",
+          "to": "1000100",
+          "letter": "ACK"
+        },
+        {
+          "from": "1000100",
+          "to": "1000000",
+          "letter": "NOTICE"
+        },
+        {
+          "from": "1000000",
+          "to": "0000000",
+          "letter": "ACK"
+        }
+      ],
+      "terminals": [],
+      "breach": null,
+      "badTerminal": null,
+      "cycle": {
+        "start": "0000000",
+        "letters": [
+          "NOTICE",
+          "ACK",
+          "NOTICE",
+          "ACK"
+        ],
+        "word": "0000000",
+        "edges": 4,
+        "cycleEntry": 0
+      },
+      "ranks": null,
+      "longest": null
+    },
+    {
+      "start": "0000100",
+      "passes": false,
+      "closureVerified": false,
+      "states": [
+        "0000100",
+        "1000100",
+        "1000000",
+        "0000000"
+      ],
+      "edges": [
+        {
+          "from": "0000100",
+          "to": "1000100",
+          "letter": "ACK"
+        },
+        {
+          "from": "1000100",
+          "to": "1000000",
+          "letter": "NOTICE"
+        },
+        {
+          "from": "1000000",
+          "to": "0000000",
+          "letter": "ACK"
+        },
+        {
+          "from": "0000000",
+          "to": "0000100",
+          "letter": "NOTICE"
+        }
+      ],
+      "terminals": [],
+      "breach": null,
+      "badTerminal": null,
+      "cycle": {
+        "start": "0000100",
+        "letters": [
+          "ACK",
+          "NOTICE",
+          "ACK",
+          "NOTICE"
+        ],
+        "word": "0000100",
+        "edges": 4,
+        "cycleEntry": 0
+      },
+      "ranks": null,
+      "longest": null
+    },
+    {
+      "start": "1010000",
+      "passes": false,
+      "closureVerified": false,
+      "states": [
+        "1010000",
+        "0010000",
+        "1000000",
+        "1010001",
+        "0000000",
+        "0010100",
+        "0010001",
+        "0000100",
+        "1010100",
+        "0010101",
+        "1000100",
+        "1010101"
+      ],
+      "edges": [
+        {
+          "from": "1010000",
+          "to": "0010000",
+          "letter": "ACK"
+        },
+        {
+          "from": "1010000",
+          "to": "1000000",
+          "letter": "COPY"
+        },
+        {
+          "from": "1010000",
+          "to": "1010001",
+          "letter": "WRIT"
+        },
+        {
+          "from": "0010000",
+          "to": "0000000",
+          "letter": "COPY"
+        },
+        {
+          "from": "0010000",
+          "to": "0010100",
+          "letter": "NOTICE"
+        },
+        {
+          "from": "0010000",
+          "to": "0010001",
+          "letter": "WRIT"
+        },
+        {
+          "from": "1000000",
+          "to": "0000000",
+          "letter": "ACK"
+        },
+        {
+          "from": "1010001",
+          "to": "0010001",
+          "letter": "ACK"
+        },
+        {
+          "from": "0000000",
+          "to": "0000100",
+          "letter": "NOTICE"
+        },
+        {
+          "from": "0010100",
+          "to": "1010100",
+          "letter": "ACK"
+        },
+        {
+          "from": "0010100",
+          "to": "0000100",
+          "letter": "COPY"
+        },
+        {
+          "from": "0010100",
+          "to": "0010101",
+          "letter": "WRIT"
+        },
+        {
+          "from": "0010001",
+          "to": "0010101",
+          "letter": "NOTICE"
+        },
+        {
+          "from": "0000100",
+          "to": "1000100",
+          "letter": "ACK"
+        },
+        {
+          "from": "1010100",
+          "to": "1000100",
+          "letter": "COPY"
+        },
+        {
+          "from": "1010100",
+          "to": "1010000",
+          "letter": "NOTICE"
+        },
+        {
+          "from": "1010100",
+          "to": "1010101",
+          "letter": "WRIT"
+        },
+        {
+          "from": "0010101",
+          "to": "1010101",
+          "letter": "ACK"
+        },
+        {
+          "from": "1000100",
+          "to": "1000000",
+          "letter": "NOTICE"
+        },
+        {
+          "from": "1010101",
+          "to": "1010001",
+          "letter": "NOTICE"
+        }
+      ],
+      "terminals": [],
+      "breach": null,
+      "badTerminal": null,
+      "cycle": {
+        "start": "1010000",
+        "letters": [
+          "ACK",
+          "NOTICE",
+          "ACK",
+          "NOTICE"
+        ],
+        "word": "1010000",
+        "edges": 4,
+        "cycleEntry": 0
+      },
+      "ranks": null,
+      "longest": null
+    }
+  ]
+}

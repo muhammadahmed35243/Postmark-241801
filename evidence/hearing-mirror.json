@@ -1,0 +1,214 @@
+[
+  {
+    "seq": 1,
+    "hearing": "dusk",
+    "version": 1,
+    "actor": "clerk",
+    "key": "214da7e9-ef1d-442d-864a-436caf685e91",
+    "command": {
+      "key": "214da7e9-ef1d-442d-864a-436caf685e91",
+      "version": 0,
+      "action": "open",
+      "start": 1
+    },
+    "snapshot": {
+      "phase": "Active",
+      "version": 1,
+      "letters": [
+        "NOTICE"
+      ],
+      "trace": [
+        "0000100"
+      ],
+      "start": 1,
+      "permits": [],
+      "revision": "b7160ead88173e6eb5daeecf4c7085853ee62f85e79a69fd6261fba477a38e95"
+    },
+    "at": "2027-01-01T08:55:34.535Z"
+  },
+  {
+    "seq": 2,
+    "hearing": "dusk",
+    "version": 2,
+    "actor": "clerk",
+    "key": "dabe912f-a19f-46b2-8602-87257d57b052",
+    "command": {
+      "key": "dabe912f-a19f-46b2-8602-87257d57b052",
+      "version": 1,
+      "action": "deliver",
+      "letter": "ACK"
+    },
+    "snapshot": {
+      "phase": "Active",
+      "version": 2,
+      "letters": [
+        "ACK",
+        "NOTICE"
+      ],
+      "trace": [
+        "0000100",
+        "1000100"
+      ],
+      "start": 1,
+      "permits": [],
+      "revision": "b7160ead88173e6eb5daeecf4c7085853ee62f85e79a69fd6261fba477a38e95"
+    },
+    "at": "2027-01-01T08:55:34.547Z"
+  },
+  {
+    "seq": 3,
+    "hearing": "dusk",
+    "version": 3,
+    "actor": "clerk",
+    "key": "8feab69e-66b1-4b2c-8864-1370e1189540",
+    "command": {
+      "key": "8feab69e-66b1-4b2c-8864-1370e1189540",
+      "version": 2,
+      "action": "deliver",
+      "letter": "NOTICE"
+    },
+    "snapshot": {
+      "phase": "Active",
+      "version": 3,
+      "letters": [
+        "ACK"
+      ],
+      "trace": [
+        "0000100",
+        "1000100",
+        "1000000"
+      ],
+      "start": 1,
+      "permits": [],
+      "revision": "b7160ead88173e6eb5daeecf4c7085853ee62f85e79a69fd6261fba477a38e95"
+    },
+    "at": "2027-01-01T08:55:34.556Z"
+  },
+  {
+    "seq": 4,
+    "hearing": "dusk",
+    "version": 4,
+    "actor": "clerk",
+    "key": "1fac772f-3bd3-444d-b347-c635e54a9bcd",
+    "command": {
+      "key": "1fac772f-3bd3-444d-b347-c635e54a9bcd",
+      "version": 3,
+      "action": "deliver",
+      "letter": "ACK"
+    },
+    "snapshot": {
+      "phase": "Active",
+      "version": 4,
+      "letters": [],
+      "trace": [
+        "0000100",
+        "1000100",
+        "1000000",
+        "0000000"
+      ],
+      "start": 1,
+      "permits": [],
+      "revision": "b7160ead88173e6eb5daeecf4c7085853ee62f85e79a69fd6261fba477a38e95"
+    },
+    "at": "2027-01-01T08:55:34.562Z"
+  },
+  {
+    "seq": 5,
+    "hearing": "dusk",
+    "version": 5,
+    "actor": "clerk",
+    "key": "bcd0dfed-fb3c-4388-9ab0-bead42976566",
+    "command": {
+      "key": "bcd0dfed-fb3c-4388-9ab0-bead42976566",
+      "version": 4,
+      "action": "deliver",
+      "letter": "NOTICE"
+    },
+    "snapshot": {
+      "phase": "Active",
+      "version": 5,
+      "letters": [
+        "NOTICE"
+      ],
+      "trace": [
+        "0000100",
+        "1000100",
+        "1000000",
+        "0000000",
+        "0000100"
+      ],
+      "start": 1,
+      "permits": [],
+      "revision": "b7160ead88173e6eb5daeecf4c7085853ee62f85e79a69fd6261fba477a38e95"
+    },
+    "at": "2027-01-01T08:55:34.568Z"
+  },
+  {
+    "seq": 6,
+    "hearing": "dusk",
+    "version": 6,
+    "actor": "inspector",
+    "key": "2983f708-f704-44aa-ab13-fba54a3ec820",
+    "command": {
+      "key": "2983f708-f704-44aa-ab13-fba54a3ec820",
+      "version": 5,
+      "action": "seal"
+    },
+    "snapshot": {
+      "phase": "Sealed",
+      "version": 6,
+      "letters": [
+        "NOTICE"
+      ],
+      "trace": [
+        "0000100",
+        "1000100",
+        "1000000",
+        "0000000",
+        "0000100"
+      ],
+      "start": 1,
+      "permits": [],
+      "revision": "b7160ead88173e6eb5daeecf4c7085853ee62f85e79a69fd6261fba477a38e95",
+      "cycle": {
+        "from": 0,
+        "to": 4
+      }
+    },
+    "at": "2027-01-01T08:55:34.575Z"
+  },
+  {
+    "seq": 7,
+    "hearing": "dusk",
+    "version": 7,
+    "actor": "judge",
+    "key": "43debf95-2416-4a75-bca7-27c580445675",
+    "command": {
+      "key": "43debf95-2416-4a75-bca7-27c580445675",
+      "version": 6,
+      "action": "publish"
+    },
+    "snapshot": {
+      "phase": "Published",
+      "version": 7,
+      "letters": [
+        "NOTICE"
+      ],
+      "trace": [
+        "0000100",
+        "1000100",
+        "1000000",
+        "0000000",
+        "0000100"
+      ],
+      "start": 1,
+      "permits": [],
+      "revision": "b7160ead88173e6eb5daeecf4c7085853ee62f85e79a69fd6261fba477a38e95",
+      "cycle": {
+        "from": 0,
+        "to": 4
+      }
+    },
+    "at": "2027-01-01T08:55:34.580Z"
+  }
+]

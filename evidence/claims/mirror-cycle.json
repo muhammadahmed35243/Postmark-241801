@@ -1,0 +1,15 @@
+{
+  "charterSha256": "b7160ead88173e6eb5daeecf4c7085853ee62f85e79a69fd6261fba477a38e95",
+  "type": "witness",
+  "kind": "cycle",
+  "start": "0000000",
+  "letters": [
+    "NOTICE",
+    "ACK",
+    "NOTICE",
+    "ACK"
+  ],
+  "word": "0000000",
+  "edges": 4,
+  "cycleEntry": 0
+}

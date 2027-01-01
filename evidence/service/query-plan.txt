@@ -1,0 +1,10 @@
+10500 synthetic entries, each history produced by decide() so it is legal.
+Two unique indexes (hearing,version) and (hearing,key) are maintained on every insert.
+
+Index Scan using decision_hearing_version_key on decision  (cost=0.29..8.30 rows=1 width=200) (actual time=0.007..0.008 rows=1 loops=1)
+  Index Cond: (((hearing)::text = 'syn900'::text) AND (version = 2))
+  Buffers: shared hit=3
+Planning:
+  Buffers: shared hit=40
+Planning Time: 2.091 ms
+Execution Time: 0.018 ms

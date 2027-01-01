@@ -1,0 +1,252 @@
+{
+  "passes": false,
+  "shortest": {
+    "breach": null,
+    "badTerminal": {
+      "start": "10000010",
+      "letters": [],
+      "word": "10000010",
+      "edges": 0
+    },
+    "cycle": null
+  },
+  "runs": [
+    {
+      "start": "00000000",
+      "passes": false,
+      "closureVerified": false,
+      "states": [
+        "00000000",
+        "10000000",
+        "00000010",
+        "10000010"
+      ],
+      "edges": [
+        {
+          "from": "00000000",
+          "to": "10000000",
+          "letter": "BELL"
+        },
+        {
+          "from": "00000000",
+          "to": "00000010",
+          "letter": "VOID"
+        },
+        {
+          "from": "10000000",
+          "to": "10000010",
+          "letter": "VOID"
+        },
+        {
+          "from": "00000010",
+          "to": "10000010",
+          "letter": "BELL"
+        }
+      ],
+      "terminals": [
+        {
+          "word": "10000010",
+          "acceptable": false
+        }
+      ],
+      "breach": null,
+      "badTerminal": {
+        "start": "00000000",
+        "letters": [
+          "BELL",
+          "VOID"
+        ],
+        "word": "10000010",
+        "edges": 2
+      },
+      "cycle": null,
+      "ranks": null,
+      "longest": {
+        "length": 2,
+        "letters": [
+          "BELL",
+          "VOID"
+        ]
+      }
+    },
+    {
+      "start": "01000000",
+      "passes": false,
+      "closureVerified": false,
+      "states": [
+        "01000000",
+        "11000000",
+        "00000000",
+        "01000001",
+        "10000000",
+        "11000001",
+        "00000010",
+        "01000101",
+        "10000010",
+        "11000101",
+        "01001101",
+        "11001101",
+        "01101101",
+        "11101101"
+      ],
+      "edges": [
+        {
+          "from": "01000000",
+          "to": "11000000",
+          "letter": "BELL"
+        },
+        {
+          "from": "01000000",
+          "to": "00000000",
+          "letter": "COPY"
+        },
+        {
+          "from": "01000000",
+          "to": "01000001",
+          "letter": "WRIT"
+        },
+        {
+          "from": "11000000",
+          "to": "10000000",
+          "letter": "COPY"
+        },
+        {
+          "from": "11000000",
+          "to": "11000001",
+          "letter": "WRIT"
+        },
+        {
+          "from": "00000000",
+          "to": "10000000",
+          "letter": "BELL"
+        },
+        {
+          "from": "00000000",
+          "to": "00000010",
+          "letter": "VOID"
+        },
+        {
+          "from": "01000001",
+          "to": "11000001",
+          "letter": "BELL"
+        },
+        {
+          "from": "01000001",
+          "to": "01000101",
+          "letter": "SEAL"
+        },
+        {
+          "from": "10000000",
+          "to": "10000010",
+          "letter": "VOID"
+        },
+        {
+          "from": "11000001",
+          "to": "11000101",
+          "letter": "SEAL"
+        },
+        {
+          "from": "00000010",
+          "to": "10000010",
+          "letter": "BELL"
+        },
+        {
+          "from": "01000101",
+          "to": "11000101",
+          "letter": "BELL"
+        },
+        {
+          "from": "01000101",
+          "to": "01001101",
+          "letter": "PRESS"
+        },
+        {
+          "from": "11000101",
+          "to": "11001101",
+          "letter": "PRESS"
+        },
+        {
+          "from": "01001101",
+          "to": "11001101",
+          "letter": "BELL"
+        },
+        {
+          "from": "01001101",
+          "to": "01101101",
+          "letter": "FERRY"
+        },
+        {
+          "from": "11001101",
+          "to": "11101101",
+          "letter": "FERRY"
+        },
+        {
+          "from": "01101101",
+          "to": "11101101",
+          "letter": "BELL"
+        }
+      ],
+      "terminals": [
+        {
+          "word": "10000010",
+          "acceptable": false
+        },
+        {
+          "word": "11101101",
+          "acceptable": false
+        }
+      ],
+      "breach": null,
+      "badTerminal": {
+        "start": "01000000",
+        "letters": [
+          "BELL",
+          "COPY",
+          "VOID"
+        ],
+        "word": "10000010",
+        "edges": 3
+      },
+      "cycle": null,
+      "ranks": null,
+      "longest": {
+        "length": 5,
+        "letters": [
+          "BELL",
+          "WRIT",
+          "SEAL",
+          "PRESS",
+          "FERRY"
+        ]
+      }
+    },
+    {
+      "start": "10000010",
+      "passes": false,
+      "closureVerified": false,
+      "states": [
+        "10000010"
+      ],
+      "edges": [],
+      "terminals": [
+        {
+          "word": "10000010",
+          "acceptable": false
+        }
+      ],
+      "breach": null,
+      "badTerminal": {
+        "start": "10000010",
+        "letters": [],
+        "word": "10000010",
+        "edges": 0
+      },
+      "cycle": null,
+      "ranks": null,
+      "longest": {
+        "length": 0,
+        "letters": []
+      }
+    }
+  ]
+}

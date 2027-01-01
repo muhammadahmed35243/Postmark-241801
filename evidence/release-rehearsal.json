@@ -1,0 +1,40 @@
+{
+  "steps": [
+    {
+      "at": "2027-01-01T08:51:00.021Z",
+      "step": "previous release serving",
+      "release": "previous",
+      "requestId": "5688a2a9-e8b7-4e5c-8132-75b374ba9ae3",
+      "status": 200,
+      "journalSha256": "e1ed7ab53e4296d88e830dcc80c502a09536f261a4887a294886e10fc13d36c4"
+    },
+    {
+      "at": "2027-01-01T08:51:02.374Z",
+      "step": "candidate process health",
+      "status": 200,
+      "release": "candidate"
+    },
+    {
+      "at": "2027-01-01T08:51:02.413Z",
+      "step": "business rehearsal",
+      "check": "the published hearing must read exactly as the previous release reads it",
+      "fieldsThatDiffer": [
+        "enabled",
+        "proof",
+        "terminal"
+      ],
+      "writeToPinnedHearing": 409,
+      "promote": false
+    },
+    {
+      "at": "2027-01-01T08:51:02.436Z",
+      "step": "promotion halted; previous release confirmed",
+      "release": "previous",
+      "requestId": "8b3af11b-548a-4375-8724-454a13bd8e29",
+      "status": 200,
+      "journalSha256": "e1ed7ab53e4296d88e830dcc80c502a09536f261a4887a294886e10fc13d36c4",
+      "publishedHearingRewritten": false
+    }
+  ],
+  "whichReleaseAnswered": "curl -si http://HOST/health  (headers X-Release and X-Request-Id), then search the replica logs for that request id"
+}

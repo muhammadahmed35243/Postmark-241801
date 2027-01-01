@@ -1,0 +1,74 @@
+{
+  "originalReceipt": {
+    "hearing": "lost",
+    "key": "the-lost-one",
+    "actor": "clerk",
+    "command": "{\"key\":\"the-lost-one\",\"version\":1,\"action\":\"deliver\",\"letter\":\"BELL\"}",
+    "response": "{\"phase\":\"Active\",\"version\":2,\"letters\":[\"BELL\"],\"trace\":[\"00000000\",\"10000000\"],\"start\":0,\"permits\":[],\"revision\":\"067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989\",\"bits\":\"10000000\",\"enabled\":[\"VOID\"],\"proof\":{\"layers\":[[\"BELL\",\"VOID\"]],\"unexplained\":[]},\"terminal\":false,\"alarm\":false,\"goal\":false,\"title\":\"The charter of Paper Quay\",\"deliveries\":1}",
+    "at": "2027-01-01T08:53:36.156Z"
+  },
+  "retryResponse": {
+    "phase": "Active",
+    "version": 2,
+    "letters": [
+      "BELL"
+    ],
+    "trace": [
+      "00000000",
+      "10000000"
+    ],
+    "start": 0,
+    "permits": [],
+    "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+    "bits": "10000000",
+    "enabled": [
+      "VOID"
+    ],
+    "proof": {
+      "layers": [
+        [
+          "BELL",
+          "VOID"
+        ]
+      ],
+      "unexplained": []
+    },
+    "terminal": false,
+    "alarm": false,
+    "goal": false,
+    "title": "The charter of Paper Quay",
+    "deliveries": 1
+  },
+  "currentHead": {
+    "phase": "Active",
+    "version": 3,
+    "letters": [
+      "BELL",
+      "VOID"
+    ],
+    "trace": [
+      "00000000",
+      "10000000",
+      "10000010"
+    ],
+    "start": 0,
+    "permits": [],
+    "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+    "bits": "10000010",
+    "enabled": [],
+    "proof": {
+      "layers": [
+        [
+          "BELL",
+          "VOID"
+        ]
+      ],
+      "unexplained": []
+    },
+    "terminal": true,
+    "alarm": false,
+    "goal": false,
+    "title": "The charter of Paper Quay",
+    "deliveries": 2
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "limit": 4,
+  "words": [
+    "000",
+    "010",
+    "011",
+    "001",
+    "000"
+  ],
+  "result": "proved infinite: a register repeats, so the cycle can recur",
+  "unlimitedRuling": "fails"
+}

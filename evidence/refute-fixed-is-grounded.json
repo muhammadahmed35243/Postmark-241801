@@ -1,0 +1,31 @@
+{
+  "claim": "Every fixed register is grounded",
+  "found": true,
+  "letters": 2,
+  "rules": 1,
+  "literals": 1,
+  "tried": 3,
+  "cleared": [
+    "2 letters 1 rules 0 literals"
+  ],
+  "charter": {
+    "title": "counterexample",
+    "letters": [
+      "A",
+      "B"
+    ],
+    "rules": [
+      "R1: A <- A"
+    ],
+    "starts": [
+      []
+    ],
+    "required": [],
+    "forbidden": [],
+    "alarm": [
+      "A",
+      "B"
+    ],
+    "permits": []
+  }
+}

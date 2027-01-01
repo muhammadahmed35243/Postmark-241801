@@ -1,0 +1,112 @@
+[
+  {
+    "order": "first-then-second",
+    "visible": [
+      {
+        "version": 1,
+        "text": "Disputed",
+        "tags": [
+          "5821262b-c8d8-4d6b-9159-5d843dc3c3b3"
+        ],
+        "contributors": [
+          "judge"
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "uid": "partition-f:5821262b-c8d8-4d6b-9159-5d843dc3c3b3",
+        "hearing": "partition-f",
+        "actor": "judge",
+        "payload": {
+          "tag": "5821262b-c8d8-4d6b-9159-5d843dc3c3b3",
+          "version": 1,
+          "text": "Disputed",
+          "op": "add",
+          "seen": []
+        }
+      },
+      {
+        "uid": "partition-f:7fbcbd4c-b334-473f-bf6e-73f9ac64abbf",
+        "hearing": "partition-f",
+        "actor": "inspector",
+        "payload": {
+          "tag": "7fbcbd4c-b334-473f-bf6e-73f9ac64abbf",
+          "version": 1,
+          "text": "Disputed",
+          "op": "remove",
+          "seen": [
+            "shared-f"
+          ]
+        }
+      },
+      {
+        "uid": "partition-f:shared-f",
+        "hearing": "partition-f",
+        "actor": "inspector",
+        "payload": {
+          "tag": "shared-f",
+          "version": 1,
+          "text": "Disputed",
+          "op": "add",
+          "seen": []
+        }
+      }
+    ]
+  },
+  {
+    "order": "second-then-first",
+    "visible": [
+      {
+        "version": 1,
+        "text": "Disputed",
+        "tags": [
+          "670445cc-abfe-4616-a713-986ecf933c57"
+        ],
+        "contributors": [
+          "judge"
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "uid": "partition-s:670445cc-abfe-4616-a713-986ecf933c57",
+        "hearing": "partition-s",
+        "actor": "judge",
+        "payload": {
+          "tag": "670445cc-abfe-4616-a713-986ecf933c57",
+          "version": 1,
+          "text": "Disputed",
+          "op": "add",
+          "seen": []
+        }
+      },
+      {
+        "uid": "partition-s:a177467b-b47e-4727-b1a0-5991510c1193",
+        "hearing": "partition-s",
+        "actor": "inspector",
+        "payload": {
+          "tag": "a177467b-b47e-4727-b1a0-5991510c1193",
+          "version": 1,
+          "text": "Disputed",
+          "op": "remove",
+          "seen": [
+            "shared-s"
+          ]
+        }
+      },
+      {
+        "uid": "partition-s:shared-s",
+        "hearing": "partition-s",
+        "actor": "inspector",
+        "payload": {
+          "tag": "shared-s",
+          "version": 1,
+          "text": "Disputed",
+          "op": "add",
+          "seen": []
+        }
+      }
+    ]
+  }
+]

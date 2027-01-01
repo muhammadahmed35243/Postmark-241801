@@ -1,0 +1,55 @@
+{
+  "word": "10000",
+  "requested": "00100",
+  "changes": [
+    "SEAL",
+    "WRIT"
+  ],
+  "letters": [
+    {
+      "letter": "WRIT",
+      "present": true,
+      "requested": false,
+      "rules": []
+    },
+    {
+      "letter": "VOID",
+      "present": false,
+      "requested": false,
+      "rules": []
+    },
+    {
+      "letter": "SEAL",
+      "present": false,
+      "requested": true,
+      "rules": [
+        {
+          "id": "P1",
+          "source": "P1: SEAL <- WRIT & !VOID",
+          "fires": true,
+          "blockers": []
+        },
+        {
+          "id": "P2",
+          "source": "P2: SEAL <- INK",
+          "fires": false,
+          "blockers": [
+            "INK"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "INK",
+      "present": false,
+      "requested": false,
+      "rules": []
+    },
+    {
+      "letter": "BELL",
+      "present": false,
+      "requested": false,
+      "rules": []
+    }
+  ]
+}

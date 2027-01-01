@@ -1,0 +1,12 @@
+{
+  "limit": 4,
+  "words": [
+    "000",
+    "010",
+    "011",
+    "001",
+    "101"
+  ],
+  "result": "still in progress at the limit",
+  "unlimitedRuling": "fails"
+}

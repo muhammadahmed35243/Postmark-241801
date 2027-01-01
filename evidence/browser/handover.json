@@ -1,0 +1,17 @@
+{
+  "heldFromJudge": true,
+  "sentAfterOwnerSignedIn": [
+    {
+      "uid": "handover:1479efaf-42ec-45ff-9d45-dc276b543bd6",
+      "hearing": "handover",
+      "actor": "inspector",
+      "payload": {
+        "tag": "1479efaf-42ec-45ff-9d45-dc276b543bd6",
+        "version": 1,
+        "text": "Held by inspector",
+        "op": "add",
+        "seen": []
+      }
+    }
+  ]
+}

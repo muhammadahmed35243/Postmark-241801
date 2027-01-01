@@ -1,0 +1,136 @@
+{
+  "id": "dock-east",
+  "ops": [
+    {
+      "tag": "a1f38c47-7fec-4947-b762-eec1750b014a",
+      "op": "remove",
+      "version": 1,
+      "text": "Read aloud",
+      "seen": [
+        "d7e40861-c87a-4f06-a465-c64b575fa850"
+      ]
+    },
+    {
+      "tag": "091b0cef-980d-449f-bb12-67193a3ecbcc",
+      "op": "add",
+      "version": 1,
+      "text": "Read aloud",
+      "seen": []
+    }
+  ],
+  "history": [
+    {
+      "rows": [
+        {
+          "uid": "dock-east:d7e40861-c87a-4f06-a465-c64b575fa850",
+          "hearing": "dock-east",
+          "actor": "inspector",
+          "payload": {
+            "tag": "d7e40861-c87a-4f06-a465-c64b575fa850",
+            "version": 1,
+            "text": "Read aloud",
+            "op": "add",
+            "seen": []
+          }
+        }
+      ],
+      "visible": [
+        {
+          "version": 1,
+          "text": "Read aloud",
+          "tags": [
+            "d7e40861-c87a-4f06-a465-c64b575fa850"
+          ],
+          "contributors": [
+            "inspector"
+          ]
+        }
+      ]
+    },
+    {
+      "rows": [
+        {
+          "uid": "dock-east:a1f38c47-7fec-4947-b762-eec1750b014a",
+          "hearing": "dock-east",
+          "actor": "inspector",
+          "payload": {
+            "tag": "a1f38c47-7fec-4947-b762-eec1750b014a",
+            "version": 1,
+            "text": "Read aloud",
+            "op": "remove",
+            "seen": [
+              "d7e40861-c87a-4f06-a465-c64b575fa850"
+            ]
+          }
+        },
+        {
+          "uid": "dock-east:d7e40861-c87a-4f06-a465-c64b575fa850",
+          "hearing": "dock-east",
+          "actor": "inspector",
+          "payload": {
+            "tag": "d7e40861-c87a-4f06-a465-c64b575fa850",
+            "version": 1,
+            "text": "Read aloud",
+            "op": "add",
+            "seen": []
+          }
+        }
+      ],
+      "visible": []
+    },
+    {
+      "rows": [
+        {
+          "uid": "dock-east:091b0cef-980d-449f-bb12-67193a3ecbcc",
+          "hearing": "dock-east",
+          "actor": "inspector",
+          "payload": {
+            "tag": "091b0cef-980d-449f-bb12-67193a3ecbcc",
+            "version": 1,
+            "text": "Read aloud",
+            "op": "add",
+            "seen": []
+          }
+        },
+        {
+          "uid": "dock-east:a1f38c47-7fec-4947-b762-eec1750b014a",
+          "hearing": "dock-east",
+          "actor": "inspector",
+          "payload": {
+            "tag": "a1f38c47-7fec-4947-b762-eec1750b014a",
+            "version": 1,
+            "text": "Read aloud",
+            "op": "remove",
+            "seen": [
+              "d7e40861-c87a-4f06-a465-c64b575fa850"
+            ]
+          }
+        },
+        {
+          "uid": "dock-east:d7e40861-c87a-4f06-a465-c64b575fa850",
+          "hearing": "dock-east",
+          "actor": "inspector",
+          "payload": {
+            "tag": "d7e40861-c87a-4f06-a465-c64b575fa850",
+            "version": 1,
+            "text": "Read aloud",
+            "op": "add",
+            "seen": []
+          }
+        }
+      ],
+      "visible": [
+        {
+          "version": 1,
+          "text": "Read aloud",
+          "tags": [
+            "091b0cef-980d-449f-bb12-67193a3ecbcc"
+          ],
+          "contributors": [
+            "inspector"
+          ]
+        }
+      ]
+    }
+  ]
+}

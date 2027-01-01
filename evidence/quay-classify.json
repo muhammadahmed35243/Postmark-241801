@@ -1,0 +1,130 @@
+{
+  "category": "Unique grounded",
+  "fixedCount": 2,
+  "groundedCount": 1,
+  "fixed": [
+    {
+      "word": "10000010",
+      "present": [
+        "BELL",
+        "VOID"
+      ],
+      "grounded": true,
+      "derived": 130,
+      "rounds": [
+        {
+          "round": 1,
+          "letter": "BELL",
+          "rules": [
+            "R1"
+          ]
+        },
+        {
+          "round": 1,
+          "letter": "VOID",
+          "rules": [
+            "R7"
+          ]
+        }
+      ],
+      "surviving": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R6",
+        "R7"
+      ],
+      "unexplained": [],
+      "unexplainedEdges": []
+    },
+    {
+      "word": "11101101",
+      "present": [
+        "BELL",
+        "COPY",
+        "FERRY",
+        "PRESS",
+        "SEAL",
+        "WRIT"
+      ],
+      "grounded": false,
+      "derived": 128,
+      "rounds": [
+        {
+          "round": 1,
+          "letter": "BELL",
+          "rules": [
+            "R1"
+          ]
+        }
+      ],
+      "surviving": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R8"
+      ],
+      "unexplained": [
+        "COPY",
+        "FERRY",
+        "PRESS",
+        "SEAL",
+        "WRIT"
+      ],
+      "unexplainedEdges": [
+        {
+          "from": "WRIT",
+          "to": "COPY",
+          "sign": "positive",
+          "rule": "R2"
+        },
+        {
+          "from": "COPY",
+          "to": "WRIT",
+          "sign": "positive",
+          "rule": "R3"
+        },
+        {
+          "from": "WRIT",
+          "to": "SEAL",
+          "sign": "positive",
+          "rule": "R5"
+        },
+        {
+          "from": "SEAL",
+          "to": "PRESS",
+          "sign": "positive",
+          "rule": "R6"
+        },
+        {
+          "from": "PRESS",
+          "to": "FERRY",
+          "sign": "positive",
+          "rule": "R8"
+        }
+      ]
+    }
+  ],
+  "occurrence": {
+    "BELL": "every",
+    "COPY": "none",
+    "FERRY": "none",
+    "INK": "none",
+    "PRESS": "none",
+    "SEAL": "none",
+    "VOID": "every",
+    "WRIT": "none"
+  },
+  "counterexample": {
+    "COPY": "10000010",
+    "FERRY": "10000010",
+    "INK": "10000010",
+    "PRESS": "10000010",
+    "SEAL": "10000010",
+    "WRIT": "10000010"
+  }
+}

@@ -1,0 +1,8 @@
+examples/claim-support.json {"valid":true}
+examples/claim-altered.json {"valid":false,"at":"/derivation/0/round","reason":"fabricated derivation round"}
+evidence/claims/quay-support.json {"valid":true}
+evidence/claims/quay-unfounded.json {"valid":true}
+evidence/claims/quay-plan.json {"valid":true}
+evidence/claims/quay-terminal.json {"valid":true}
+evidence/claims/mirror-plan.json {"valid":true}
+evidence/claims/mirror-cycle.json {"valid":true}

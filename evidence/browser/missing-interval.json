@@ -1,0 +1,42 @@
+{
+  "browserLog": [
+    "2027-01-01T08:54:44.440Z subscribed after v1",
+    "2027-01-01T08:54:44.696Z subscribed after v3"
+  ],
+  "viewerTimeline": [
+    "v1clerk / open / 00000000",
+    "v2clerk / deliver BELL / 10000000",
+    "v3clerk / deliver VOID / 10000010"
+  ],
+  "serverTimeline": [
+    {
+      "version": 1,
+      "key": "o",
+      "command": {
+        "key": "o",
+        "version": 0,
+        "action": "open"
+      }
+    },
+    {
+      "version": 2,
+      "key": "a",
+      "command": {
+        "key": "a",
+        "version": 1,
+        "action": "deliver",
+        "letter": "BELL"
+      }
+    },
+    {
+      "version": 3,
+      "key": "b",
+      "command": {
+        "key": "b",
+        "version": 2,
+        "action": "deliver",
+        "letter": "VOID"
+      }
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "edges": [
+    {
+      "from": "WRIT",
+      "to": "COPY",
+      "sign": "positive",
+      "rule": "R2",
+      "ruleNumber": 2,
+      "position": 13,
+      "source": "R2: COPY <- WRIT"
+    },
+    {
+      "from": "COPY",
+      "to": "WRIT",
+      "sign": "positive",
+      "rule": "R3",
+      "ruleNumber": 3,
+      "position": 13,
+      "source": "R3: WRIT <- COPY"
+    },
+    {
+      "from": "INK",
+      "to": "WRIT",
+      "sign": "positive",
+      "rule": "R4",
+      "ruleNumber": 4,
+      "position": 13,
+      "source": "R4: WRIT <- INK & BELL"
+    },
+    {
+      "from": "BELL",
+      "to": "WRIT",
+      "sign": "positive",
+      "rule": "R4",
+      "ruleNumber": 4,
+      "position": 19,
+      "source": "R4: WRIT <- INK & BELL"
+    },
+    {
+      "from": "WRIT",
+      "to": "SEAL",
+      "sign": "positive",
+      "rule": "R5",
+      "ruleNumber": 5,
+      "position": 13,
+      "source": "R5: SEAL <- WRIT & !VOID"
+    },
+    {
+      "from": "VOID",
+      "to": "SEAL",
+      "sign": "negative",
+      "rule": "R5",
+      "ruleNumber": 5,
+      "position": 20,
+      "source": "R5: SEAL <- WRIT & !VOID"
+    },
+    {
+      "from": "SEAL",
+      "to": "PRESS",
+      "sign": "positive",
+      "rule": "R6",
+      "ruleNumber": 6,
+      "position": 14,
+      "source": "R6: PRESS <- SEAL"
+    },
+    {
+      "from": "COPY",
+      "to": "VOID",
+      "sign": "negative",
+      "rule": "R7",
+      "ruleNumber": 7,
+      "position": 13,
+      "source": "R7: VOID <- !COPY & !INK"
+    },
+    {
+      "from": "INK",
+      "to": "VOID",
+      "sign": "negative",
+      "rule": "R7",
+      "ruleNumber": 7,
+      "position": 21,
+      "source": "R7: VOID <- !COPY & !INK"
+    },
+    {
+      "from": "PRESS",
+      "to": "FERRY",
+      "sign": "positive",
+      "rule": "R8",
+      "ruleNumber": 8,
+      "position": 14,
+      "source": "R8: FERRY <- PRESS & !VOID"
+    },
+    {
+      "from": "VOID",
+      "to": "FERRY",
+      "sign": "negative",
+      "rule": "R8",
+      "ruleNumber": 8,
+      "position": 22,
+      "source": "R8: FERRY <- PRESS & !VOID"
+    }
+  ],
+  "components": [
+    {
+      "letters": [
+        "BELL"
+      ],
+      "cyclic": false
+    },
+    {
+      "letters": [
+        "COPY",
+        "WRIT"
+      ],
+      "cyclic": true
+    },
+    {
+      "letters": [
+        "FERRY"
+      ],
+      "cyclic": false
+    },
+    {
+      "letters": [
+        "INK"
+      ],
+      "cyclic": false
+    },
+    {
+      "letters": [
+        "PRESS"
+      ],
+      "cyclic": false
+    },
+    {
+      "letters": [
+        "SEAL"
+      ],
+      "cyclic": false
+    },
+    {
+      "letters": [
+        "VOID"
+      ],
+      "cyclic": false
+    }
+  ]
+}

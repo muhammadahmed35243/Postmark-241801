@@ -1,0 +1,50 @@
+{
+  "isolation": "read committed",
+  "locks": [
+    "pg_advisory_xact_lock(hashtext(id))",
+    "head row FOR UPDATE"
+  ],
+  "order": "the transaction granted the advisory lock first wins",
+  "east": {
+    "status": 201,
+    "body": {
+      "phase": "Active",
+      "version": 1,
+      "letters": [],
+      "trace": [
+        "00000000"
+      ],
+      "start": 0,
+      "permits": [],
+      "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+      "bits": "00000000",
+      "enabled": [
+        "BELL",
+        "VOID"
+      ],
+      "proof": {
+        "layers": [
+          [
+            "BELL",
+            "VOID"
+          ]
+        ],
+        "unexplained": []
+      },
+      "terminal": false,
+      "alarm": false,
+      "goal": false,
+      "title": "The charter of Paper Quay",
+      "deliveries": 0
+    }
+  },
+  "west": {
+    "status": 409,
+    "body": {
+      "statusCode": 409,
+      "message": "Refresh the hearing",
+      "requestId": "7422ab99-953c-48d9-90df-0816e9de6ff5",
+      "node": "Zeta37"
+    }
+  }
+}

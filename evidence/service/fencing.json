@@ -1,0 +1,67 @@
+{
+  "leaseA": {
+    "id": "d1452102-9264-4ff4-b816-119bb10b03aa",
+    "fence": 1,
+    "cursor": 0
+  },
+  "leaseB": {
+    "id": "d1452102-9264-4ff4-b816-119bb10b03aa",
+    "fence": 2,
+    "cursor": 0
+  },
+  "acceptedFromB": {
+    "accepted": true,
+    "cursor": 32,
+    "done": false
+  },
+  "refusedFromA": {
+    "accepted": false,
+    "reason": "stale fencing token"
+  },
+  "refusedRepeat": {
+    "accepted": false,
+    "reason": "position already advanced"
+  },
+  "partial": {
+    "id": "d1452102-9264-4ff4-b816-119bb10b03aa",
+    "status": "running",
+    "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+    "options": {},
+    "evaluated": 32,
+    "total": 256,
+    "fence": 2,
+    "best": {
+      "ids": [
+        "A",
+        "D"
+      ],
+      "cost": 5,
+      "qualifies": true,
+      "longest": 10,
+      "failure": null
+    },
+    "failure": null,
+    "claim": "known feasible set; optimality not proved"
+  },
+  "final": {
+    "id": "d1452102-9264-4ff4-b816-119bb10b03aa",
+    "status": "done",
+    "revision": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+    "options": {},
+    "evaluated": 256,
+    "total": 256,
+    "fence": 2,
+    "best": {
+      "ids": [
+        "A",
+        "D"
+      ],
+      "cost": 5,
+      "qualifies": true,
+      "longest": 10,
+      "failure": null
+    },
+    "failure": null,
+    "claim": "proved optimum"
+  }
+}

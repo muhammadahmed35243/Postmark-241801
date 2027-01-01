@@ -1,0 +1,43 @@
+{
+  "rejectedSource": "{\"title\":\"bad\",\"letters\":[\"A\",\"B\"],\"rules\":[\"R1: A <- B & !B\"],\"starts\":[[]],\"required\":[],\"forbidden\":[],\"alarm\":[\"A\"],\"permits\":[]}\n",
+  "normalisedForm": null,
+  "diagnostic": {
+    "message": "rule 1, character 14: opposing literals on B",
+    "rule": 1,
+    "character": 14
+  },
+  "lastAccepted": {
+    "revision": "59bada53150a77c9368f3211fed4bd7f4a1d2d4e4ca5970e39d9cfb08cc0117c",
+    "source": "{\n\"title\":\"A law written twice\",\n\"letters\":[\"WRIT\",\"VOID\",\"SEAL\",\"INK\",\"BELL\"],\n\"rules\":[\"P1: SEAL <- WRIT & !VOID\",\"P2: SEAL <- INK\"],\n\"starts\":[[\"WRIT\"]],\n\"required\":[\"SEAL\"],\"forbidden\":[\"VOID\"],\"alarm\":[\"VOID\",\"SEAL\"],\"permits\":[]\n}\n",
+    "normalised": {
+      "title": "A law written twice",
+      "letters": [
+        "WRIT",
+        "VOID",
+        "SEAL",
+        "INK",
+        "BELL"
+      ],
+      "rules": [
+        "P1: SEAL <- WRIT & !VOID",
+        "P2: SEAL <- INK"
+      ],
+      "starts": [
+        [
+          "WRIT"
+        ]
+      ],
+      "required": [
+        "SEAL"
+      ],
+      "forbidden": [
+        "VOID"
+      ],
+      "alarm": [
+        "VOID",
+        "SEAL"
+      ],
+      "permits": []
+    }
+  }
+}

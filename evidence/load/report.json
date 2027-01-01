@@ -1,0 +1,102 @@
+{
+  "seed": 20270101,
+  "clients": "24 closed-loop clients, 150 ms think time",
+  "hardware": "Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz, 12 logical CPUs, 16 GB, Windows_NT 10.0.26200, Node v26.3.0",
+  "dataset": "50 opened seed hearings, plus the decisions made during the run",
+  "topology": "2 API processes, embedded PostgreSQL 17, round-robin proxy in place of NGINX, database-polling press in place of Redis workers",
+  "healthy": {
+    "run": "healthy",
+    "requests": 1200,
+    "seconds": 8.453,
+    "mix": {
+      "live": 780,
+      "decision": 200,
+      "retry": 100,
+      "pinned": 100,
+      "job": 20
+    },
+    "liveReadP95Ms": 20.51,
+    "liveReadSamples": 780,
+    "unexpectedFailures": 0,
+    "conflicts409": 0,
+    "rejected4xx": 0,
+    "timeouts": 0,
+    "requestsRetriedAfterConnectionLoss": 0,
+    "publicationDelayMs": {
+      "p50": 201,
+      "p95": 1740,
+      "max": 1839
+    },
+    "clocks": "API, press and client run on one host and share one clock",
+    "largestBacklog": 68,
+    "catchUpAfterPressRestoreMs": null,
+    "decisionsWithoutBulletinAfterRecovery": 0,
+    "commandKeys": {
+      "acceptedByClients": 200,
+      "inJournal": 200,
+      "acceptedButMissing": 0,
+      "journalledButUnconfirmed": 0
+    },
+    "intervals": []
+  },
+  "degraded": {
+    "run": "degraded",
+    "requests": 1200,
+    "seconds": 8.379,
+    "mix": {
+      "live": 780,
+      "decision": 200,
+      "retry": 100,
+      "pinned": 100,
+      "job": 20
+    },
+    "liveReadP95Ms": 17.92,
+    "liveReadSamples": 780,
+    "unexpectedFailures": 0,
+    "conflicts409": 0,
+    "rejected4xx": 0,
+    "timeouts": 0,
+    "requestsRetriedAfterConnectionLoss": 0,
+    "publicationDelayMs": {
+      "p50": 965,
+      "p95": 3430,
+      "max": 3896
+    },
+    "clocks": "API, press and client run on one host and share one clock",
+    "largestBacklog": 78,
+    "catchUpAfterPressRestoreMs": 2203,
+    "decisionsWithoutBulletinAfterRecovery": 0,
+    "commandKeys": {
+      "acceptedByClients": 200,
+      "inJournal": 200,
+      "acceptedButMissing": 0,
+      "journalledButUnconfirmed": 0
+    },
+    "intervals": [
+      {
+        "event": "replica B stopped",
+        "at": 1798793498985,
+        "at_request": 201,
+        "secondsIn": 1.396
+      },
+      {
+        "event": "press stopped",
+        "at": 1798793502421,
+        "at_request": 701,
+        "secondsIn": 4.832
+      },
+      {
+        "event": "replica B restored",
+        "at": 1798793502692,
+        "at_request": 738,
+        "secondsIn": 5.103
+      },
+      {
+        "event": "press restored",
+        "at": 1798793504528,
+        "at_request": 1001,
+        "secondsIn": 6.939
+      }
+    ]
+  }
+}

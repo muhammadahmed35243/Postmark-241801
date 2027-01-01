@@ -1,0 +1,9 @@
+{
+  "charterSha256": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+  "register": "11101101",
+  "type": "unfounded",
+  "set": [
+    "COPY",
+    "WRIT"
+  ]
+}

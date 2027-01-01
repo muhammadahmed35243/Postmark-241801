@@ -1,0 +1,18 @@
+✔ journey 1: three desks record and publish a hearing (15776.826ms)
+✔ journey 2: split docket, shared address, keyboard graph (1260.0354ms)
+✔ journey 3: a partition converges in both reconnection orders (19598.4319ms)
+✔ journey 4: a queue is never sent by another user (4482.9066ms)
+✔ journey 5: editor matches the server; prediction precedes result (1411.0167ms)
+✔ journey 6: one replica lost, then the server: the copy stays readable (2319.9823ms)
+✔ journey 7: mirror hearing in its own database closes a cycle (5839.0828ms)
+✔ journey 8: both executions of the stubborn clerk in one graph (3475.4231ms)
+✔ journey 9: edge to source, permit job and step player (4153.0487ms)
+✔ no uncaught errors in any page (0.3827ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 60481.7434

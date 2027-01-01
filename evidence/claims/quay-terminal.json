@@ -1,0 +1,12 @@
+{
+  "charterSha256": "067db30f9259b728872db80d86387b4f314e087112c057ef4e812a8621a3c989",
+  "type": "witness",
+  "kind": "badTerminal",
+  "start": "00000000",
+  "letters": [
+    "BELL",
+    "VOID"
+  ],
+  "word": "10000010",
+  "edges": 2
+}
