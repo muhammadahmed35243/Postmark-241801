@@ -44,7 +44,7 @@ Quarantined dispatches: node scripts/redrive.cjs lists them, node scripts/redriv
 
 Other commands are listed at the top of scripts/office.cjs. The checker does not import the interpreter.
 
-## Network profile (written, not run for this release: no Docker or Redis available)
+## Network profile (full Compose deployment unverified)
 
     node scripts/setup.cjs
     docker build -t postmark:local .
@@ -67,6 +67,6 @@ DATABASE_URL=... npm run migrate
 
 - Replica stopped: the other one serves; clients reconnect and read a new snapshot.
 - Press stopped: decisions continue, the public edition waits at its last contiguous version.
-- Redis lost (by design, not exercised): PostgreSQL holds all accepted decisions; reconcile --rebuild.
+- Redis lost. Rebuild missing bulletins with `npm run reconcile -- --rebuild` using the original database and charter. See `evidence/redis/redis-lost.json` for the isolated test.
 - Release: build once, rehearse hearing behaviour against a copy before promotion. If proof,
   enabled letters or terminal status differ, keep the previous release; the journal is not rewritten.

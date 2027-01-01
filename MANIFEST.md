@@ -29,10 +29,13 @@ Private repository: https://github.com/muhammadahmed35243/Postmark-241801
 | Counterexample search | evidence/refute-*.json |
 | Hearings | evidence/hearing-*.json, evidence/ferry-*.json |
 | Screenshots, partition, missing interval | evidence/browser/ |
+| Report screenshots and captions | 241801-report.pdf, pages 8–13 |
+| Local PostgreSQL run on two API processes at revision f9239d7 | evidence/local-run/ |
+| Redis recovery, duplicate delivery, quarantine and cache checks | evidence/redis/ |
 | Database, fencing, publication | evidence/service/ |
 | Accepted charter revisions (original and canonical) | revisions/ |
 | Load runs | evidence/load/ |
 | Release rehearsal | evidence/release-rehearsal.json |
 | Dependency audit and SBOM | evidence/dependency-audit.txt, evidence/sbom.json |
 
-Not verified: Redis, Docker, NGINX, Prometheus, Grafana, CI (report, section 8).
+The Redis and PostgreSQL tests ran separately from a full Compose deployment. The full stack, alerts and release workflow still require verification.
