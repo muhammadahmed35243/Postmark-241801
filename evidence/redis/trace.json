@@ -1,0 +1,81 @@
+{
+  "traceId": "4bf92f3577b34da6a3ce929d0e0e4736",
+  "bulletinTrace": "00-4bf92f3577b34da6a3ce929d0e0e4736-ca889c612e436c3e-01",
+  "spans": [
+    {
+      "traceId": "4bf92f3577b34da6a3ce929d0e0e4736",
+      "spanId": "ca889c612e436c3e",
+      "parent": "8d0333c4a7bfbb2c",
+      "name": "ledger.apply",
+      "service": "api",
+      "ms": 22.0191,
+      "attributes": {
+        "postmark.hearing": "traced",
+        "postmark.key": "traced-o",
+        "postmark.replayed": false
+      }
+    },
+    {
+      "traceId": "4bf92f3577b34da6a3ce929d0e0e4736",
+      "spanId": "8d0333c4a7bfbb2c",
+      "parent": "00f067aa0ba902b7",
+      "name": "HTTP POST",
+      "service": "api",
+      "ms": 51.12,
+      "attributes": {
+        "http.path": "/api/hearing/traced",
+        "postmark.request": "a3b134ed-0490-48fa-ae94-1aecd527645e",
+        "http.status": 201
+      }
+    },
+    {
+      "traceId": "4bf92f3577b34da6a3ce929d0e0e4736",
+      "spanId": "054b8386a49b01ae",
+      "parent": "b1188aad8b1ca1f0",
+      "name": "ledger.apply",
+      "service": "api",
+      "ms": 1.8992,
+      "attributes": {
+        "postmark.hearing": "traced",
+        "postmark.key": "traced-o",
+        "postmark.replayed": true
+      }
+    },
+    {
+      "traceId": "4bf92f3577b34da6a3ce929d0e0e4736",
+      "spanId": "b1188aad8b1ca1f0",
+      "parent": "00f067aa0ba902b7",
+      "name": "HTTP POST",
+      "service": "api",
+      "ms": 4.6212,
+      "attributes": {
+        "http.path": "/api/hearing/traced",
+        "postmark.request": "f715f573-eb2b-4b5a-8c7b-9a7b16d353f5",
+        "http.status": 201
+      }
+    },
+    {
+      "traceId": "4bf92f3577b34da6a3ce929d0e0e4736",
+      "spanId": "cb39d9480220cdff",
+      "parent": "ca889c612e436c3e",
+      "name": "relay",
+      "service": "press",
+      "ms": 0.4609,
+      "attributes": {
+        "postmark.dispatch": "traced:1"
+      }
+    },
+    {
+      "traceId": "4bf92f3577b34da6a3ce929d0e0e4736",
+      "spanId": "722d19c5b160d921",
+      "parent": "cb39d9480220cdff",
+      "name": "press.publish",
+      "service": "press",
+      "ms": 4.3884,
+      "attributes": {
+        "postmark.dispatch": "traced:1",
+        "postmark.outcome": "stored"
+      }
+    }
+  ]
+}

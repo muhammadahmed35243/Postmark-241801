@@ -8,80 +8,86 @@
       "uid": "relay-drill:1",
       "hearing": "relay-drill",
       "version": 1,
-      "sent": false
+      "sent": false,
+      "trace": "00-84172de07ec77fd57ee14cab44a0cf90-12f098cf893d4667-01"
     },
     {
       "uid": "relay-drill:2",
       "hearing": "relay-drill",
       "version": 2,
-      "sent": false
+      "sent": false,
+      "trace": "00-b095e27358400cc8158e7ccdca2b47c0-f66e10ae106d8001-01"
     }
   ],
   "offsetsBeforeRestart": [
     {
-      "id": "1798794751941-0",
+      "id": "1798795324049-0",
       "message": {
-        "uid": "relay-drill:1"
+        "uid": "relay-drill:1",
+        "trace": "00-84172de07ec77fd57ee14cab44a0cf90-12f098cf893d4667-01"
       }
     }
   ],
   "offsetsAfter": [
     {
-      "id": "1798794751941-0",
+      "id": "1798795324049-0",
       "message": {
-        "uid": "relay-drill:1"
+        "uid": "relay-drill:1",
+        "trace": "00-84172de07ec77fd57ee14cab44a0cf90-12f098cf893d4667-01"
       }
     },
     {
-      "id": "1798794753614-0",
+      "id": "1798795326115-0",
       "message": {
-        "uid": "relay-drill:1"
+        "uid": "relay-drill:1",
+        "trace": "00-84172de07ec77fd57ee14cab44a0cf90-12f098cf893d4667-01"
       }
     },
     {
-      "id": "1798794753619-0",
+      "id": "1798795326121-0",
       "message": {
-        "uid": "relay-drill:2"
+        "uid": "relay-drill:2",
+        "trace": "00-b095e27358400cc8158e7ccdca2b47c0-f66e10ae106d8001-01"
       }
     }
   ],
   "workerLog": [
     {
-      "consumer": "Zeta37-7604",
+      "consumer": "Zeta37-17680",
       "step": "relayed",
       "uid": "relay-drill:1",
-      "offset": "1798794751941-0"
+      "offset": "1798795324049-0"
     },
     {
-      "consumer": "Zeta37-18968",
+      "consumer": "Zeta37-15296",
       "step": "relayed",
       "uid": "relay-drill:1",
-      "offset": "1798794753614-0"
+      "offset": "1798795326115-0"
     },
     {
-      "consumer": "Zeta37-18968",
+      "consumer": "Zeta37-15296",
       "step": "relayed",
       "uid": "relay-drill:2",
-      "offset": "1798794753619-0"
+      "offset": "1798795326121-0"
     },
     {
-      "consumer": "Zeta37-18968",
+      "consumer": "Zeta37-15296",
       "uid": "relay-drill:1",
-      "offset": "1798794751941-0",
+      "offset": "1798795324049-0",
       "outcome": "stored",
       "acked": 1
     },
     {
-      "consumer": "Zeta37-18968",
+      "consumer": "Zeta37-15296",
       "uid": "relay-drill:1",
-      "offset": "1798794753614-0",
+      "offset": "1798795326115-0",
       "outcome": "duplicate",
       "acked": 1
     },
     {
-      "consumer": "Zeta37-18968",
+      "consumer": "Zeta37-15296",
       "uid": "relay-drill:2",
-      "offset": "1798794753619-0",
+      "offset": "1798795326121-0",
       "outcome": "stored",
       "acked": 1
     }

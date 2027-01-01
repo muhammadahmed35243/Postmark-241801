@@ -29,6 +29,7 @@ export class Dispatch {
   @Column() hearing!: string;
   @Column() version!: number;
   @Column({ default: false }) sent!: boolean;
+  @Column({ type: "varchar", nullable: true }) trace!: string | null;
 }
 @Entity()
 export class Bulletin {
@@ -37,5 +38,6 @@ export class Bulletin {
   @Column() version!: number;
   @Column("simple-json") summary!: object;
   @Column({ default: 1 }) deliveries!: number;
+  @Column({ type: "varchar", nullable: true }) trace!: string | null;
 }
 export { visible } from "./orset";

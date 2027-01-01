@@ -360,3 +360,73 @@ test(
     });
   },
 );
+
+test(
+  "one trace runs from the request to the bulletin; a retry is linked",
+  {
+    skip,
+  },
+  async () => {
+    const { collector } = require("../scripts/trace-collector.cjs");
+    const sink = collector();
+    sink.server.unref(); // a failure must not hold the run open
+    const port = await h.freePort();
+    await new Promise((r) => sink.server.listen(port, "127.0.0.1", r));
+    const otel = { OTEL_EXPORTER_OTLP_ENDPOINT: "http://127.0.0.1:" + port };
+    const traced = await h.startApi({
+      DATABASE_URL: url,
+      REDIS_URL: redisUrl,
+      OTEL_SERVICE_NAME: "api",
+      ...otel,
+    });
+    const press = worker({ OTEL_SERVICE_NAME: "press", ...otel });
+    const id = "traced",
+      traceId = "4bf92f3577b34da6a3ce929d0e0e4736";
+    const post = () =>
+      fetch(traced.base + "/api/hearing/" + id, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: "Bearer " + clerk,
+          traceparent: "00-" + traceId + "-00f067aa0ba902b7-01",
+        },
+        body: JSON.stringify({
+          key: "traced-o",
+          version: 0,
+          action: "open",
+          start: 0,
+        }),
+      });
+    assert.equal((await post()).status, 201);
+    assert.equal((await post()).status, 201); // exact retry
+    await printed(id, 1);
+    const mine = () => sink.spans.filter((s) => s.traceId === traceId);
+    await until(
+      () => mine().some((s) => s.name === "press.publish"),
+      "press span exported",
+    );
+    await until(
+      () => mine().filter((s) => s.name === "ledger.apply").length === 2,
+      "both ledger spans exported",
+    );
+    const replayed = mine()
+      .filter((s) => s.name === "ledger.apply")
+      .map((s) => s.attributes["postmark.replayed"]);
+    assert.deepEqual(replayed.sort(), [false, true]);
+    assert.ok(mine().some((s) => s.name === "relay"));
+    const [row] = await bulletins(id);
+    assert.ok(row.trace.includes(traceId));
+    assert.equal(
+      await mod.store.db.getRepository(mod.store.Decision).countBy({
+        hearing: id,
+      }),
+      1,
+    );
+    save("trace.json", { traceId, bulletinTrace: row.trace, spans: mine() });
+    fs.writeFileSync("evidence/redis/trace-viewer.html", sink.page());
+    await press.stop();
+    await traced.stop();
+    sink.server.closeAllConnections();
+    sink.server.close();
+  },
+);

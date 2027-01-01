@@ -43,6 +43,7 @@ export function publish(uid: string) {
         version: job.version,
         summary: bulletinFor(event),
         deliveries: 1,
+        trace: job.trace,
       })
       .orIgnore()
       .execute();

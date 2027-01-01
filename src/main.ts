@@ -86,6 +86,7 @@ function inlinePress() {
     }
   }, 400).unref();
 }
+import { start, Tracing } from "./trace";
 async function main() {
   await init();
   const app = await NestFactory.create(App);
@@ -97,17 +98,32 @@ async function main() {
     }),
   );
   app.useGlobalFilters(new Problems());
+  app.useGlobalInterceptors(new Tracing());
   app.use((req: Request, res: Response, next: NextFunction) => {
     const request = randomUUID(),
       stop = latency.startTimer();
     const trace =
       /^00-([0-9a-f]{32})-/.exec(String(req.headers.traceparent))?.[1] ??
       randomBytes(16).toString("hex");
+    const server = start(
+      "HTTP " + req.method,
+      String(
+        req.headers.traceparent ??
+          `00-${trace}-${randomBytes(8).toString("hex")}-01`,
+      ),
+      {
+        "http.path": req.path,
+        "postmark.request": request,
+      },
+    );
+    (req as any).traceparent = server.traceparent;
     res.setHeader("X-Request-Id", request);
     res.setHeader("X-Trace-Id", trace);
     res.setHeader("X-Node", hostname());
     res.setHeader("X-Release", process.env.RELEASE || "unreleased");
     res.on("finish", () => {
+      server.span.setAttribute("http.status", res.statusCode);
+      server.span.end();
       const seconds = stop({
         method: req.method,
         status: String(res.statusCode),

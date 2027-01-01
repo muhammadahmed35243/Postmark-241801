@@ -8,6 +8,7 @@ x-api: &api
     CLERK_PASSWORD: ${CLERK_PASSWORD:?}
     INSPECTOR_PASSWORD: ${INSPECTOR_PASSWORD:?}
     JUDGE_PASSWORD: ${JUDGE_PASSWORD:?}
+    OTEL_EXPORTER_OTLP_ENDPOINT: http://jaeger:4318
   depends_on:
     db:
       condition: service_healthy
@@ -34,6 +35,9 @@ services:
       retries: 30
   cache:
     image: redis:7-alpine
+  jaeger:
+    image: jaegertracing/all-in-one:1.57
+    ports: ["127.0.0.1:16686:16686"]
   press:
     <<: *api
     command: ["node","dist/worker.js"]

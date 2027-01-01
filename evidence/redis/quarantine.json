@@ -4,21 +4,21 @@
   "retryLimit": 5,
   "quarantine": [
     {
-      "offset": "1798794763699-0",
+      "offset": "1798795339224-0",
       "uid": "undefined",
-      "source": "1798794762163-0",
+      "source": "1798795336975-0",
       "reason": "unknown dispatch"
     },
     {
-      "offset": "1798794763701-0",
+      "offset": "1798795339227-0",
       "uid": "nowhere:1",
-      "source": "1798794762163-1",
+      "source": "1798795336976-0",
       "reason": "unknown dispatch"
     },
     {
-      "offset": "1798794768923-0",
+      "offset": "1798795345844-0",
       "uid": "ghost:1",
-      "source": "1798794763693-0",
+      "source": "1798795339209-0",
       "reason": "retry limit"
     }
   ],
@@ -35,66 +35,34 @@
   },
   "workerLog": [
     {
-      "consumer": "Zeta37-5260",
+      "consumer": "Zeta37-17528",
       "step": "relayed",
       "uid": "ghost:1",
-      "offset": "1798794763689-0"
+      "offset": "1798795339209-0"
     },
     {
-      "consumer": "Zeta37-5260",
+      "consumer": "Zeta37-17528",
       "step": "relayed",
       "uid": "after-junk:1",
-      "offset": "1798794763694-0"
+      "offset": "1798795339215-0"
     },
     {
-      "consumer": "Zeta37-5260",
+      "consumer": "Zeta37-17528",
       "step": "relayed",
       "uid": "after-junk:2",
-      "offset": "1798794763695-0"
+      "offset": "1798795339217-0"
     },
     {
-      "consumer": "Zeta37-5260",
+      "consumer": "Zeta37-17528",
       "uid": "after-junk:1",
-      "offset": "1798794763694-0",
+      "offset": "1798795339215-0",
       "outcome": "stored",
       "acked": 1
     },
     {
-      "consumer": "Zeta37-5260",
+      "consumer": "Zeta37-17528",
       "uid": "after-junk:2",
-      "offset": "1798794763695-0",
-      "outcome": "duplicate",
-      "acked": 1
-    },
-    {
-      "consumer": "Zeta37-5260",
-      "uid": "after-junk:1",
-      "offset": "1798794763697-0",
-      "outcome": "duplicate",
-      "acked": 1
-    },
-    {
-      "consumer": "Zeta37-19844",
-      "step": "relayed",
-      "uid": "ghost:1",
-      "offset": "1798794763693-0"
-    },
-    {
-      "consumer": "Zeta37-19844",
-      "step": "relayed",
-      "uid": "after-junk:1",
-      "offset": "1798794763697-0"
-    },
-    {
-      "consumer": "Zeta37-19844",
-      "step": "relayed",
-      "uid": "after-junk:2",
-      "offset": "1798794763699-0"
-    },
-    {
-      "consumer": "Zeta37-19844",
-      "uid": "after-junk:2",
-      "offset": "1798794763699-0",
+      "offset": "1798795339217-0",
       "outcome": "stored",
       "acked": 1
     }

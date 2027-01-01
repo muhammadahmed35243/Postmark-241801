@@ -1,4 +1,5 @@
 import { MarginNote, Dispatch, Bulletin } from "./mail";
+import { current, start } from "./trace";
 import {
   DataSource,
   Entity,
@@ -186,6 +187,25 @@ export class Ledger {
   // Lock order: advisory lock on the hearing, then its head row. Waits are
   // bounded to 3 s; serialisation, deadlock and lock timeouts retry 3 times.
   async apply(id: string, c: Command, actor: string) {
+    const { span, traceparent } = start("ledger.apply", current.getStore(), {
+      "postmark.hearing": id,
+      "postmark.key": c.key,
+    });
+    try {
+      const result = await current.run(traceparent ?? "", () =>
+        this.commit(id, c, actor, span),
+      );
+      return result;
+    } finally {
+      span.end();
+    }
+  }
+  private async commit(
+    id: string,
+    c: Command,
+    actor: string,
+    span: ReturnType<typeof start>["span"],
+  ) {
     const stop = waits.startTimer();
     const work = async (manager: EntityManager) => {
       if (url) {
@@ -239,6 +259,7 @@ export class Ledger {
         hearing: id,
         version,
         sent: false,
+        trace: current.getStore() ?? null,
       });
       return { response, replayed: false };
     };
@@ -246,6 +267,7 @@ export class Ledger {
       try {
         const done = await atomically(work);
         stop();
+        span.setAttribute("postmark.replayed", done.replayed);
         if (!done.replayed) commits.inc({ action: c.action });
         return done.response;
       } catch (e: any) {

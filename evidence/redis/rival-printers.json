@@ -1,30 +1,30 @@
 {
   "paused": {
-    "consumer": "Zeta37-16820",
+    "consumer": "Zeta37-20164",
     "step": "paused",
     "uid": "rival:1",
-    "offset": "1798794759311-0"
+    "offset": "1798795333545-0"
   },
   "takeover": [
     {
-      "consumer": "Zeta37-5788",
+      "consumer": "Zeta37-17260",
       "uid": "rival:1",
-      "offset": "1798794759311-0",
+      "offset": "1798795333545-0",
       "outcome": "stored",
       "acked": 1
     },
     {
-      "consumer": "Zeta37-5788",
+      "consumer": "Zeta37-17260",
       "uid": "rival:2",
-      "offset": "1798794759315-0",
+      "offset": "1798795333551-0",
       "outcome": "stored",
       "acked": 1
     }
   ],
   "resumed": {
-    "consumer": "Zeta37-16820",
+    "consumer": "Zeta37-20164",
     "uid": "rival:1",
-    "offset": "1798794759311-0",
+    "offset": "1798795333545-0",
     "outcome": "duplicate",
     "acked": 0
   },

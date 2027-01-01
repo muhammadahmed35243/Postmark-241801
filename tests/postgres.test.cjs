@@ -189,7 +189,7 @@ test("upgrading a database with a published hearing keeps retries", async () => 
     `INSERT INTO decision(hearing,version,actor,key,command,snapshot,"at") VALUES ('old',1,'clerk','legacy-key',$1,$2,'then')`,
     [JSON.stringify(open("legacy-key")), JSON.stringify(state)],
   );
-  assert.deepEqual(await migrate(old), ["002_service.sql"]);
+  assert.deepEqual(await migrate(old), ["002_service.sql", "003_trace.sql"]);
   const api = await h.startApi({ DATABASE_URL: old, PRESS: "none" });
   const token = (await h.login(api.base, "clerk")).token;
   const retry = await send(api, "old", token, open("legacy-key"));

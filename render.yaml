@@ -1,0 +1,34 @@
+# Render Blueprint: one web service and one PostgreSQL database on free plans.
+# Bulletins are printed inside the API process; Redis is not part of this demo.
+databases:
+  - name: postmark-db
+    plan: free
+services:
+  - type: web
+    name: postmark-241801
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: node scripts/migrate.cjs && node dist/main.js
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: postmark-db
+          property: connectionString
+      - key: NODE_VERSION
+        value: "22"
+      - key: HOST
+        value: 0.0.0.0
+      - key: PRESS
+        value: inline
+      - key: RELEASE
+        value: 241801-final-2027-01-01
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLERK_PASSWORD
+        generateValue: true
+      - key: INSPECTOR_PASSWORD
+        generateValue: true
+      - key: JUDGE_PASSWORD
+        generateValue: true

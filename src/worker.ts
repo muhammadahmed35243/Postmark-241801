@@ -6,6 +6,7 @@ import { existsSync } from "node:fs";
 import { db } from "./store";
 import { Dispatch } from "./mail";
 import { publish } from "./press";
+import { start } from "./trace";
 import { run as runJob } from "./jobs";
 
 const stream = "postmark:dispatch",
@@ -18,7 +19,7 @@ const pauseFile = process.env.PAUSE_FILE;
 const log = (entry: object) =>
   console.log(JSON.stringify({ consumer, ...entry }));
 const consumer = hostname() + "-" + process.pid;
-type Entry = { id: string; message: { uid: string } };
+type Entry = { id: string; message: { uid: string; trace?: string } };
 
 async function run() {
   await db.initialize();
@@ -49,7 +50,12 @@ async function run() {
       order: { version: "ASC" },
     })) {
       // a crash between these two lines repeats the entry, never loses it
-      const offset = await client.xAdd(stream, "*", { uid: row.uid });
+      const relay = start("relay", row.trace, { "postmark.dispatch": row.uid });
+      const offset = await client.xAdd(stream, "*", {
+        uid: row.uid,
+        trace: relay.traceparent ?? "",
+      });
+      relay.span.end();
       log({ step: "relayed", uid: row.uid, offset });
       if (fault === "relay-after-publish") process.exit(3);
       await repo.update(row.uid, { sent: true });
@@ -90,7 +96,12 @@ async function run() {
           while (!existsSync(pauseFile))
             await new Promise((r) => setTimeout(r, 100));
         }
+        const press = start("press.publish", item.message.trace, {
+          "postmark.dispatch": String(item.message.uid),
+        });
         const outcome = await publish(item.message.uid);
+        press.span.setAttribute("postmark.outcome", outcome);
+        press.span.end();
         if (fault === "after-commit") {
           log({ step: "committed", uid: item.message.uid, offset: item.id });
           process.exit(3);

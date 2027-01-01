@@ -7,15 +7,15 @@
   "reads": [
     {
       "label": "cold history",
-      "ms": 4.91
+      "ms": 5.33
     },
     {
       "label": "warm history, other replica",
-      "ms": 56.15
+      "ms": 63.85
     },
     {
       "label": "post-commit live",
-      "ms": 4.27
+      "ms": 5.2
     }
   ]
 }
